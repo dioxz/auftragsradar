@@ -230,7 +230,7 @@ def euro(v):
     return f"{v:,.0f}\u00a0€".replace(',', '.') if v else ''
 
 
-BRAND = 'Vergabedienst Franken'
+BRAND = 'Auftragsdienst Franken'
 
 
 def render(lots, trade, region, today):

@@ -1,4 +1,4 @@
-# Vergabedienst Franken
+# Auftragsdienst Franken
 
 Weekly digest of open public tenders per trade for Ober- und Mittelfranken.
 
