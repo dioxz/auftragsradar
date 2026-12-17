@@ -1,0 +1,396 @@
+{
+ "date": "2026-12-17",
+ "trade": "haustechnik",
+ "region": "franken",
+ "tenders": [
+  {
+   "notice": "19a7c1df-898b-499d-8eae-6621f47b4c2c",
+   "version": "01",
+   "issued": "2026-11-12",
+   "buyer": "Bezirk Oberfranken, namens und im Auftrag der Gesundheitseinrichtungen des Bezirks Oberfranken (GeBO)",
+   "project": "NKJP_410_Sanitärinstallationsanlagen",
+   "title": "NKJP_410_Sanitärinstallationsanlagen: Das LV beinhaltet die Installation der innenliegenden …",
+   "description": "Das LV beinhaltet die Installation der innenliegenden Regenentwässerung und der Schmutzwasserentwässerung (ca. 1405 m SML-Rohr), die Installation des Trinkwassernetzes (ca. 7585 m Edelstahlrohr) sowie die Ausstattung des Gebäudes mit Sanitärgegenständen (ca. 235 Stück).",
+   "main_cpv": "45332400",
+   "cpv": [
+    "45332400",
+    "45332200",
+    "45332300"
+   ],
+   "nuts": [
+    "DE242",
+    "DE242"
+   ],
+   "city": "Bayreuth",
+   "deadline": "2027-01-13",
+   "start": "2027-03-22",
+   "end": "2029-06-04",
+   "duration": "",
+   "value": null,
+   "docs": "https://xvergabe.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a17d7272ac-64668dfb8b4d3c6c&",
+   "sme": false
+  },
+  {
+   "notice": "41bb3239-27fa-4c62-a69c-486acf813343",
+   "version": "01",
+   "issued": "2026-11-12",
+   "buyer": "Bezirk Oberfranken, namens und im Auftrag der Gesundheitseinrichtungen des Bezirks Oberfranken (GeBO)",
+   "project": "NKJP_420_Wärmeversorgungsanlagen",
+   "title": "NKJP_420_Wärmeversorgungsanlagen: Das LV beinhaltet die Installation einer Fernwärmeübergabestation …",
+   "description": "Das LV beinhaltet die Installation einer Fernwärmeübergabestation sowie die Installation des Heizungsverteilnetzes (ca. 3380 m Stahlrohr). Außerdem die Installation von Heizkörpern ( 18 Stück) sowie Fußbodenheizung (ca. 6.000 m²).",
+   "main_cpv": "45331000",
+   "cpv": [
+    "45331000",
+    "45331100"
+   ],
+   "nuts": [
+    "DE242",
+    "DE242"
+   ],
+   "city": "Bayreuth",
+   "deadline": "2027-01-13",
+   "start": "2027-03-22",
+   "end": "2029-06-04",
+   "duration": "",
+   "value": null,
+   "docs": "https://xvergabe.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a17d7333c1-2a005f107d89d25d&",
+   "sme": false
+  },
+  {
+   "notice": "4c80afbb-6d07-45e8-a452-3d2c97dab4f8",
+   "version": "01",
+   "issued": "2026-11-12",
+   "buyer": "Bezirk Oberfranken, namens und im Auftrag der Gesundheitseinrichtungen des Bezirks Oberfranken (GeBO)",
+   "project": "NKJP_430_Raumlufttechnische Anlagen",
+   "title": "NKJP_430_Raumlufttechnische Anlagen: Das LV beinhaltet die Installation einer RLT-Anlage mit zugehörigem …",
+   "description": "Das LV beinhaltet die Installation einer RLT-Anlage mit zugehörigem Luftverteilnetz (ca. 2300 m² Kanal und ca. 2725 m Wickelfalzrohr). \nAuch die Installation eine Kältemaschine sowie des Kälteverteilnetzes (ca. 2420 m Stahlrohr) wird gefordert.",
+   "main_cpv": "45331000",
+   "cpv": [
+    "45331000",
+    "45331100",
+    "45331200"
+   ],
+   "nuts": [
+    "DE242",
+    "DE242"
+   ],
+   "city": "Bayreuth",
+   "deadline": "2027-01-13",
+   "start": "2027-03-22",
+   "end": "2029-06-04",
+   "duration": "",
+   "value": null,
+   "docs": "https://xvergabe.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a17d74b482-5c3429d2b52b9991&",
+   "sme": false
+  },
+  {
+   "notice": "d6bfab90-3e33-4bba-8fc5-4a3ad934a765",
+   "version": "01",
+   "issued": "2026-12-09",
+   "buyer": "Klinikum Nürnberg",
+   "project": "Neubau \"Zentrum für seelische Gesundheit (ZfsG)\" am Klinikum Nürnberg, Campus Nord",
+   "title": "Neubau \"Zentrum für seelische Gesundheit (ZfsG)\" am Klinikum Nürnberg, Campus Nord: Das Projekt ZfsG wird gemäß Artikel 11 des Bayerischen …",
+   "description": "Das Projekt ZfsG wird gemäß Artikel 11 des Bayerischen Krankenhausgesetzes (BayKrG) gefördert.\nKennzahlen des Gebäudes: NUF 23.134 m², davon 13.496 m² NF, BGF 26.875 m², BRI 107.100 m³; UG bis OG4 (6 Geschosse)\nHauptmengen: 109 St. Fertignasszellen, Grundfläche je ca. 5–6 m², mit unterschiedlichen Typen und Ausstattungen.\nLeistungsumfang: Planung, Fertigung, Lieferung, Einbringung, Montage, Feinreinigung und Inbetriebnahme.\nEinschließlich Wand- und Bodenbeläge, Decken, Türzargen, Sanitärobjekte und Armaturen, Elektro- und Lüftungstechnik, elektrische Wandheizung, Ausstattung nach Typ sowie Musternasszelle vor Serienfertigung.\nBesondere Anforderungen des Krankenhaus- und Psychiatriebaus: Sicherheitsanforderungen, Suizidprävention, vandalismusresistente Ausführung und Hygieneanforderungen.\nDie Ausschreibung erfolgt als Leistungsprogramm nach § 7c EU VOB/A, ergänzt um konstruktive Vorgaben nach § 7b EU VOB/A, soweit der Auftraggeber diese für den Betrieb der Einrichtung und die vorgesehene Baustellenabwicklung benötigt. Die Wahl der konkreten Lösung innerhalb der Vorgaben bleibt dem Bieter überlassen. Bauweisen und Ausführungen sind so anzubieten, dass die Nasszelle als werkseitiges Gesamtsystem wirkt. Die nachfolgend genannten Bauweisen und Materialien sind aus technischen Gründen ausgeschlossen.\nDie Fertignasszellen sind ausschließlich in selbsttragender Leichtbauweise (Skelett- bzw. Schalenbauweise) anzubieten. Konstruktionen aus Beton, Stahlbeton oder Leichtbeton (Massivbauweise) sind aus folgenden technischen Gründen ausgeschlossen: Das hohe Eigengewicht mineralischer Konstruktionen ist mit der zulässigen Flächenlast der Tragkonstruktion nicht vereinbar. Zudem ist die zerstörungsfreie Revisionierbarkeit der wand-, boden- und deckenseitigen Installationsebenen bei mineralischen, kraftschlüssig vergossenen Bauweisen konstruktionsbedingt stark eingeschränkt oder nicht gegeben.\nAlle Bauteile der Fertignasszelle werden nach einem einheitlichen werkseitigen Vorfertigungs- und Prüfprinzip hergestellt. Ausführungen vor Ort sind auf das Minimum zu reduzieren und konsistent mit der übrigen werkseitigen Qualitätssicherung herzustellen. Fügestellen vor Ort, deren Langzeit-Dichtheit über die gesamte Nutzungsdauer der Nasszelle nicht mit vergleichbarer Zuverlässigkeit wie bei werkseitiger Ausführung sichergestellt und nicht objektiv und gleichwertig geprüft werden kann, sind ausgeschlossen. Hierzu zählen z. B. verschweißte Vinylböden (Bahnenware), deren Schweißnaht eine technologisch andersartige Fügestelle darstellt.\nDie funktionale Ausschreibung eröffnet dem AN die Option, die Nasszellen wahlweise als Stück oder elementiert auf der Baustelle zu liefern. Die Einbringung als Stück erfolgt erst nach Fertigstellung des Rohbaus.",
+   "main_cpv": "45215100",
+   "cpv": [
+    "45215100",
+    "45223821",
+    "45332400"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "",
+   "deadline": "2027-01-13",
+   "start": "2027-02-22",
+   "end": "2029-02-09",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.deutsche-evergabe.de/dashboards/dashboard_off/6295f248-0824-4803-8ebf-ce177c076027",
+   "sme": false
+  },
+  {
+   "notice": "c0e5ece7-5fb7-480c-8560-b7ee848a64e8",
+   "version": "01",
+   "issued": "2026-11-27",
+   "buyer": "Landkreis Wunsiedel i. Fichtelgebirge",
+   "project": "Sanitärtrennwände",
+   "title": "Sanitärtrennwände: G 011 Sanitärtrennwände",
+   "description": "G 011 Sanitärtrennwände",
+   "main_cpv": "45000000",
+   "cpv": [
+    "45000000",
+    "45421141",
+    "45332400"
+   ],
+   "nuts": [
+    "DE24D"
+   ],
+   "city": "Selb",
+   "deadline": "2027-01-14",
+   "start": "2027-06-14",
+   "end": "2027-06-21",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/306405",
+   "sme": false
+  },
+  {
+   "notice": "5c7259ac-c002-400e-84cb-30fa5067c841",
+   "version": "01",
+   "issued": "2026-11-04",
+   "buyer": "Staatliches Bauamt Bayreuth",
+   "project": "26E Heizanl u zentr Wassererwaermungsanl",
+   "title": "26E Heizanl u zentr Wassererwaermungsanl: 4 St Pelletkessel a 200kW;4 St freisteh.Kaminanl.Höhe ca. 15 m;2 St …",
+   "description": "4 St Pelletkessel a 200kW;4 St freisteh.Kaminanl.Höhe ca. 15 m;2 St Pelletbunker mit Schrägboden u Schneckenaustragung;2 St Pufferspeicher 20.000 L;\n3 St Wärmepumpen 180-300kW;ca. 1.950 kg Stahl-UK für die Wärmepumpen\nInstallation von ca. 8.134m Heizungsleitungen (Halbedelsstahl Pressen DN12-DN40) im Gebäude\nInstallation von ca. 3.561m Heizungsleitungen (Stahlrohr schweißen DN50-DN150) im Gebäude\nEinbau von ca. 3.495 Heizungs-Armaturen und Zubehör\nEinbau von 24 Frischwasserstationen\nEinbau von 8 Pufferpeichern 1000-4000L\nEinbau von 19 Plattenwärmetauschern 55-600kW\nEinbau von ca. 17.545 m² Fußbodenheizung\nEinbau von ca. 465 m² Sportbodenheizung\nEinbau von 6 Deckenstrahlplatten a 36 m\nInstallation von ca. 1.450 m Fernwärmeleitung Stahlmantelrohr (DN40-DN125)\n1 Stück Kaltwassersatz 300 kW\n1 Stück Kaltwassersatz 80 kW\nca. 1.050 kg Stahl-UK für die Kaltwassersätze\nEinbau von ca. 145 m² Heiz-/Kühldecke\nEinbau von ca. 85 Stück Kühlgeräte (1kW - 24kW)\nInstallation von ca. 2.569 m Kälteleitungen (Halbedelstahl-Pressen DN12-DN40) im Gebäude\nInstallation von ca. 1.518 m Kälteleitungen (Stahlrohr schweißen DN50-DN150) im Gebäude\nEinbau von ca. 1.949 Kälte-Armaturen und Zubehör\nEinbau von 4 Pufferpeichern 5000 L\nEinbau von 1 Pufferpeichern 500 L",
+   "main_cpv": "45216113",
+   "cpv": [
+    "45216113",
+    "45331100"
+   ],
+   "nuts": [
+    "DE24D"
+   ],
+   "city": "Marktredwitz",
+   "deadline": "2027-01-19",
+   "start": "2027-03-22",
+   "end": "2030-05-17",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/305896",
+   "sme": false
+  },
+  {
+   "notice": "829b44c1-3f9a-48c1-a2f9-a25b0cc98aaa",
+   "version": "01",
+   "issued": "2026-11-11",
+   "buyer": "Staatliches Bauamt Bayreuth",
+   "project": "26E Raumlufttechnische Anlagen",
+   "title": "26E Raumlufttechnische Anlagen: -\t1 St. raumlufttechnisches Zentralgerät für Zu- und Abluft, …",
+   "description": "-\t1 St. raumlufttechnisches Zentralgerät für Zu- und Abluft, Volumenstrom ca. 5.450 m³/h, mit Wärmerückgewinnung, Vorerwärmung, Kühlung, Nacherwärmung, Filtration, EC-Ventilatoren und Anbindung an Geräteautomation\n-\t1 St. dezentrales Zu- und Abluftgerät mit Wärmerückgewinnung für die Einzelraumlüftung im BA II, Luftvolumenstrom ca. 15 bis 97 m³/h, mit Feuchteregelung\n-\tca. 260 lfdm Wickelfalzrohre aus verzinktem Stahlblech, DN 100 bis DN 200, einschließlich zugehöriger Form-, Verbindungs- und Befestigungsteile\n-\tca. 52 lfdm flexible Luftleitungen DN 100 bis DN 200 für technisch erforderliche Anschlussbereiche\n-\tca. 323 m² rechteckige Luftleitungen aus verzinktem Stahlblech sowie ca. 281 m² zugehörige Formstücke\n-\tumfangreiche Aufhänge-, Stütz-, Trag- und Sonderkonstruktionen für Luftleitungen und Anlagenteile einschließlich Profil- und Montageschienen\n-\tca. 110 St. konstante Volumenstromregler/-begrenzer sowie 4 St. variable Volumenstromregler mit elektrischer Regelung\n-\t22 St. Brandschutzklappen EI 90 S in runder und rechteckiger Ausführung einschließlich elektrischer Antriebe, Endlagenüberwachung und erforderlicher Anschlussarbeiten\n-\tca. 112 St. Rund- und Kulissenschalldämpfer zur Begrenzung der Luft- und Körperschallübertragung\n-\t52 St. Zu- und Abluftventile sowie 65 St. Zu- und Abluftgitter einschließlich Einbaurahmen und Volumenstromeinstellung\n-\t1 St. Wetterschutzgitter für Außenluft sowie 1 St. Deflektorhaube mit Flachdachsockel für Fortluft\n-\t2 St. Rauchauslöseeinrichtungen für Luftleitungen einschließlich Überwachung und Funktionsprüfung\n-\tca. 70 St. Wand-/Deckendurchführungen mit nichtbrennbarer Mineralwolle und erforderliche brandschutztechnische Fugenverschlüsse im Bereich der Brandschutzklappen\n-\tca. 27 St. Kernbohrungen in Beton, sowie Einmess-, Kennzeichnungs- und Ausschnittarbeiten für Durchführungen\n-\tLuftmengenmessung und Einregulierung der Gesamtanlage einschließlich Soll-Ist-Vergleich und Leistungsmessungen\n-\tFunktions-, Hygiene- und Abnahmeprüfungen einschließlich Staubdichtemessung, sowie Mitwirkung bei Lüftungs- und Brandschutzklappenabnahmen\n-\tMitwirkung bei der Inbetriebnahme der Elektro-, MSR- und Gebäudeautomation einschließlich Prüfung der Schnittstellen und Datenpunktfunktionen\n-\tEinweisung des Bedienpersonals, Anlagenkennzeichnung, Anlagenschemata, Bestands- und Revisionsunterlagen sowie technische Dokumentation.",
+   "main_cpv": "45216112",
+   "cpv": [
+    "45216112",
+    "45331200"
+   ],
+   "nuts": [
+    "DE242"
+   ],
+   "city": "Bayreuth",
+   "deadline": "2027-01-19",
+   "start": "2027-03-22",
+   "end": "2028-01-31",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/306100",
+   "sme": false
+  },
+  {
+   "notice": "118c8e2d-c749-428c-98ab-fe4f580637e3",
+   "version": "01",
+   "issued": "2026-12-15",
+   "buyer": "Klinikum Nürnberg",
+   "project": "Neubau \"Zentrum für seelische Gesundheit\" am Klinikum Nürnberg - Medienanbindungen TW & Heizung",
+   "title": "Neubau \"Zentrum für seelische Gesundheit\" am Klinikum Nürnberg - Medienanbindungen TW & Heizung: ca. 100 m Demontage TW-Leitungen DN 50",
+   "description": "ca. 100 m Demontage TW-Leitungen DN 50 \nca. 6 Stück Demontage TW-Armaturen bis DN 50\nca. 200 m Rohrleitungen aus Edelstahl, genutet DN 100\nca. 150 Stück Form- und Verbindundungsstücke\nca. 8 Stück Absperrarmaturen TW\nca. 200 m Rohrdämmung für TW-Leitungen DN 100\nca. 170 m Rohrleitungen Stahlrohr DN 125 - Heizung\nca. 45 Stück Form- und Verbindungsstücke DN 125 \nca. 5 Stück Absperrarmaturen DN 125 - Heizung\nca. 200 m Rohrdämmung für Heizungsleitungen DN 125",
+   "main_cpv": "45215100",
+   "cpv": [
+    "45215100",
+    "45315000",
+    "45331000",
+    "45331231",
+    "45332000",
+    "45332200",
+    "45332300",
+    "45332400"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "",
+   "deadline": "2027-01-22",
+   "start": "2027-04-05",
+   "end": "2027-07-02",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.deutsche-evergabe.de/dashboards/dashboard_off/118c8e2d-c749-428c-98ab-fe4f580637e3",
+   "sme": false
+  },
+  {
+   "notice": "34363c40-d4f5-41d7-b02c-ca266668cec2",
+   "version": "01",
+   "issued": "2026-12-03",
+   "buyer": "Rummelsberger Diakonie e.V.",
+   "project": "Neubau Wohnheim und Förderstätte",
+   "title": "Neubau Wohnheim und Förderstätte: 09.45 Sanitär",
+   "description": "09.45 Sanitär",
+   "main_cpv": "45330000",
+   "cpv": [
+    "45330000",
+    "45332000",
+    "45332400"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-22",
+   "start": "2027-04-26",
+   "end": "2028-08-11",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332536",
+   "sme": true
+  },
+  {
+   "notice": "2223071b-d43c-43d5-8594-f61e39f56c59",
+   "version": "01",
+   "issued": "2026-12-04",
+   "buyer": "Rummelsberger Diakonie e.V.",
+   "project": "Neubau Wohnheim und Förderstätte",
+   "title": "Neubau Wohnheim und Förderstätte: 09.75 Lüftung",
+   "description": "09.75 Lüftung",
+   "main_cpv": "45330000",
+   "cpv": [
+    "45330000",
+    "45331200"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-22",
+   "start": "2027-04-26",
+   "end": "2028-08-11",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332541",
+   "sme": true
+  },
+  {
+   "notice": "80aa53e8-8c84-48ce-9674-48898057bab2",
+   "version": "01",
+   "issued": "2026-12-08",
+   "buyer": "Rummelsberger Diakonie e.V.",
+   "project": "Neubau Wohnheim und Förderstätte",
+   "title": "Neubau Wohnheim und Förderstätte: 09.40 Heizung",
+   "description": "09.40 Heizung",
+   "main_cpv": "45330000",
+   "cpv": [
+    "45330000",
+    "45331100"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-26",
+   "start": "2027-04-26",
+   "end": "2028-08-11",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332686",
+   "sme": true
+  },
+  {
+   "notice": "1877ce9b-01c1-4a8f-bb05-ce89a44e7d6b",
+   "version": "01",
+   "issued": "2026-12-08",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Sanitaeranlagen",
+   "title": "Sanitaeranlagen: Abwasserleitung Guss, Edelstahlrohre, E-Durchlauferhitzer, …",
+   "description": "Abwasserleitung Guss, Edelstahlrohre, E-Durchlauferhitzer, WC-Anlagen, WT-Anlagen, Urinal-Anlagen, Beh. WC-Anlagen,\nDuschanlagen, Druckerhöhungsanlage, Osmoseanlage, Hebeanlagen, Trockensteigleitung, Entnahmeschränke",
+   "main_cpv": "45330000",
+   "cpv": [
+    "45330000",
+    "45332400"
+   ],
+   "nuts": [
+    "DE252"
+   ],
+   "city": "Erlangen",
+   "deadline": "2027-01-26",
+   "start": "2027-05-03",
+   "end": "2029-03-29",
+   "duration": "",
+   "value": 721848.74,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/296682",
+   "sme": false
+  },
+  {
+   "notice": "c2b8cbdc-6742-44a0-8f3e-7ffd8031fdcc",
+   "version": "01",
+   "issued": "2026-11-18",
+   "buyer": "Staatliches Bauamt Bayreuth",
+   "project": "26E Raumlufttechnische Anlagen",
+   "title": "26E Raumlufttechnische Anlagen: 9 Stück RLT Zentralgeräte zur Außenaufstellung 2.500 - 41.000 m³/h",
+   "description": "9 Stück RLT Zentralgeräte zur Außenaufstellung 2.500 - 41.000 m³/h\n1 Stück RLT Zentralgerät zur Innenaufstellung 4.500 m³/h\n2 Stück RLT Umluftgeräte 3.300 m³/h\n3 Stück Kompaktlüftungsgeräte 580 m³/h\n18 Stück dezentrale Lüftungsgeräte mit WRG\n7 Stück Dachventilatoren\n13 Stück Axialventilatoren Abluft\nEinbau von 9.123 m² Lüftungskanäle\nEinbau von 8.891 m Wickelfalzrohre DN80-500\nEinbau von 1.082 Stück Tellerventile\nEinbau von 164 Stück Brandschutztellerventile\nEinbau von 275 Stück Dralldurchlässe\nEinbau von 48 Stück Weitwurfdüsen\nEinbau von 432 m² Küchenlüftungsdecke\nEinbau von 205 Stück eckigen Brandschutzklappen\nEinbau von 1.143 Stück runden Brandschutzklappen\nEinbau von 1.756 Stück Schalldämpfer rund flexibel\nEinbau von 1.576 Stück Volumenstromreglern",
+   "main_cpv": "45216113",
+   "cpv": [
+    "45216113",
+    "45331200"
+   ],
+   "nuts": [
+    "DE24D"
+   ],
+   "city": "Marktredwitz",
+   "deadline": "2027-02-02",
+   "start": "2027-03-29",
+   "end": "2030-05-17",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/306308",
+   "sme": false
+  },
+  {
+   "notice": "09c34e4f-7211-470b-9b8b-6cb84052fbf9",
+   "version": "01",
+   "issued": "2026-11-27",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Kaeltetechnik",
+   "title": "Kaeltetechnik: Kaeltetechnische Anlagen bestehend aus:",
+   "description": "Kaeltetechnische Anlagen bestehend aus:\nNK-/TK-Zellenkombination, ca. 5,8 x 3,3 x 2,48m\nNK-/TK-Zellenkombination, ca. 8,2 x 9,8 x 2,48m\nNK-/TK-Zellenkombination, ca. 8,1 x 9,9 x 2,48m\nNK-Kühlzelle, ca. 3,9 x 3,1 x 2,48m\nNK-Kühlzelle, ca. 4, x 2,2 x 2,48 m\nKältemaschinen, R290, 60 kW\nRückkühler als Tischkühler 86 kW\nTK-Kaskadenverbund R744, 14,6 kW\nSoleluftkühler 1,1 kW + 2,1 kW + 2,2 kW + 3 kW + 4,6 kW\nVerdampfer R744, 2,9 kW + 3,4 kW + 2-4 kW\nSchnellkühler/Schockfroster R290, 3,5 kW\nTischkühlgeräte R290, 1,72 kW\nPumpen, Puffer (1500 l) und Zubehör (MAGs, Entgasung etc.) Solekreisläufe\nRohrinstallation Edelstahl 18-88,9 mm, ca. 1125m\nRohrinstallation Kupfer 6mm-1/2, ca. 110m\nDämmung\nLüftungstechnik Notentlüftung, ca. 5200m3/h\nMSR Schaltschrank",
+   "main_cpv": "45331231",
+   "cpv": [
+    "45331231",
+    "45331230"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-02-02",
+   "start": "2027-04-27",
+   "end": "2029-06-19",
+   "duration": "",
+   "value": 1643905.88,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/304357",
+   "sme": false
+  },
+  {
+   "notice": "d07ae097-362e-40d2-9dad-402c1f858570",
+   "version": "01",
+   "issued": "2026-12-11",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Heizungs und Kaeltetechnische Anlagen",
+   "title": "Heizungs und Kaeltetechnische Anlagen: KG 420: Fernwärmeübergabestation Leistung 244 KW, 15 St …",
+   "description": "KG 420: Fernwärmeübergabestation Leistung 244 KW, 15 St Deckenlufterhitzer sowie 170 m Mehrschichtverbundrohr als Winterbauheizung, 1500 m Stahlrohr schwarz, 8 St Pumpengruppen, 13 St Fußbodenheizungsverteiler, 11.000 m Fußboden Heizungsrohr aus PE, KG 434: 2 St luftgekühlte Kaltwassersätze (Propan) Leistung je 150 KW, 1 St Trockenrückkühler Leistung 180 KW, 2 St Pufferspeicher je 3000 L, 450 m Stahlrohr schwarz, 6 St Pumpengruppen",
+   "main_cpv": "45331100",
+   "cpv": [
+    "45331100",
+    "45331231"
+   ],
+   "nuts": [
+    "DE252"
+   ],
+   "city": "Erlangen",
+   "deadline": "2027-02-16",
+   "start": "2027-05-03",
+   "end": "2029-03-29",
+   "duration": "",
+   "value": 1344537.82,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/304459",
+   "sme": false
+  }
+ ]
+}

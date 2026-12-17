@@ -1,0 +1,487 @@
+{
+ "date": "2026-12-17",
+ "trade": "elektro",
+ "region": "franken",
+ "tenders": [
+  {
+   "notice": "bc1efd2e-9262-49ff-ae56-85c8cfd58b68",
+   "version": "01",
+   "issued": "2026-11-18",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Energiezentrale NEA und Schaltanlagen",
+   "title": "Energiezentrale NEA und Schaltanlagen: - 20 kV-Schaltanlage, gasisoliert, 4 Schaltfelder",
+   "description": "- 20 kV-Schaltanlage, gasisoliert, 4 Schaltfelder\n- Zwei Trockentransformatoren 800 kVA\n- Niederspannungsschaltanlagen, 9 Schaltfelder\n- Ersatznetzanlage 500 kVA",
+   "main_cpv": "45311000",
+   "cpv": [
+    "45311000"
+   ],
+   "nuts": [
+    "DE252"
+   ],
+   "city": "Erlangen",
+   "deadline": "2026-12-22",
+   "start": "2027-06-21",
+   "end": "2028-12-22",
+   "duration": "",
+   "value": 1171004.77,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/304517",
+   "sme": false
+  },
+  {
+   "notice": "d304076e-922d-4e60-961f-56e9dc2925ce",
+   "version": "01",
+   "issued": "2026-11-25",
+   "buyer": "Klinikum Nürnberg",
+   "project": "Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Potentialausgleich",
+   "title": "Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Potentialausgleich: 1750 m Erdungskabel und -leitungen;",
+   "description": "1750 m Erdungskabel und -leitungen;\n130 Erdungsschellen",
+   "main_cpv": "45215100",
+   "cpv": [
+    "45215100",
+    "45215130",
+    "45311200",
+    "45312100",
+    "45312310",
+    "45314000"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "",
+   "deadline": "2027-01-11",
+   "start": "2027-02-15",
+   "end": "2027-03-31",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.deutsche-evergabe.de/dashboards/dashboard_off/d304076e-922d-4e60-961f-56e9dc2925ce",
+   "sme": false
+  },
+  {
+   "notice": "73754391-c246-49a7-a800-7ed39fc4c2ba",
+   "version": "01",
+   "issued": "2026-12-02",
+   "buyer": "Germanisches Nationalmuseum",
+   "project": "Germanisches Nationalmuseum - Sanierung Süd- und Südwestbau Nürnberg - VE405 Elektroinstallationsarbeiten",
+   "title": "Germanisches Nationalmuseum - Sanierung Süd- und Südwestbau Nürnberg - VE405 Elektroinstallationsarbeiten: siehe Leistungsverzeichnis",
+   "description": "siehe Leistungsverzeichnis",
+   "main_cpv": "45311200",
+   "cpv": [
+    "45311200"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-13",
+   "start": "2027-04-12",
+   "end": "2030-06-04",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.tender24.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a23739e792-75f50dd516fe88fb",
+   "sme": false
+  },
+  {
+   "notice": "405e7cde-eae2-41d1-9bd2-2f63f84d30c5",
+   "version": "01",
+   "issued": "2026-12-11",
+   "buyer": "VAG Verkehrs-Aktiengesellschaft",
+   "project": "HAS+ VP408 Errichtung einer PV-Anlage",
+   "title": "HAS+ VP408 Errichtung einer PV-Anlage: Errichtung einer Photovoltaikanlage auf zwei bestehenden begrünten …",
+   "description": "Errichtung einer Photovoltaikanlage auf zwei bestehenden begrünten Flachdächern mit einer Gesamtleistung von ca. 150 kWp.\nLieferung, Montage und Anschluss von ca. 325 PV-Modulen einschließlich drei Wechselrichtern, Leistungsoptimierern und erforderlicher Anlagentechnik.\nHerstellung der erforderlichen DC-Verkabelung sowie Einbindung der Anlagensteuerung, des Netz- und Anlagenschutzes und der Fernwirktechnik.\nAbschließend erfolgen Inbetriebnahme, technische Prüfung gemäß DIN EN 62446-1 sowie die vollständige Anlagendokumentation.",
+   "main_cpv": "45311000",
+   "cpv": [
+    "45311000"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "",
+   "deadline": "2027-01-18",
+   "start": "2027-03-01",
+   "end": "2027-05-21",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.deutsche-evergabe.de/dashboards/dashboard_off/405e7cde-eae2-41d1-9bd2-2f63f84d30c5",
+   "sme": true
+  },
+  {
+   "notice": "6749d9fe-4369-4c3a-9461-f0d1155b7459",
+   "version": "01",
+   "issued": "2026-12-10",
+   "buyer": "Klinikum Nürnberg",
+   "project": "Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Steigleitungen",
+   "title": "Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Steigleitungen: 15 km Steigleitungen",
+   "description": "15 km Steigleitungen",
+   "main_cpv": "45215100",
+   "cpv": [
+    "45215100",
+    "45215130",
+    "45311200",
+    "45312100",
+    "45312310",
+    "45314000"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "",
+   "deadline": "2027-01-18",
+   "start": "2027-03-01",
+   "end": "2027-04-15",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.deutsche-evergabe.de/dashboards/dashboard_off/6749d9fe-4369-4c3a-9461-f0d1155b7459",
+   "sme": false
+  },
+  {
+   "notice": "f1515e13-50be-44ff-a370-c75840552798",
+   "version": "01",
+   "issued": "2026-11-12",
+   "buyer": "Staatliches Bauamt Bayreuth",
+   "project": "26E Gebaeudeautomation",
+   "title": "26E Gebaeudeautomation: 4 St Zentrale Automationsschwerpunkte mit Bediengerät",
+   "description": "4 St Zentrale Automationsschwerpunkte mit Bediengerät\n5 St Dezentrale Automationsschwerpunkte\n1107 St physikalische Datenpunkte\n262 St Sensoren\n191 St Aktoren\n9 St Schaltanlagen\n12500 m Verkabelung\n1 St Managementbedieneinrichtung MBE\n2000 St MBE Datenpunkte\n105 St MBE Anlagenbild",
+   "main_cpv": "45216112",
+   "cpv": [
+    "45216112",
+    "45317000"
+   ],
+   "nuts": [
+    "DE242"
+   ],
+   "city": "Bayreuth",
+   "deadline": "2027-01-19",
+   "start": "2027-03-22",
+   "end": "2029-12-17",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/306240",
+   "sme": false
+  },
+  {
+   "notice": "8cbe4a2a-6fba-4710-ba85-fb9c4eafda11",
+   "version": "01",
+   "issued": "2026-12-02",
+   "buyer": "VAG Verkehrs-Aktiengesellschaft",
+   "project": "HAS+ VP428 Prozessnetzwerk",
+   "title": "HAS+ VP428 Prozessnetzwerk: Am VAG-Betriebshof Heinrich-Altes-Straße in Nürnberg werden die …",
+   "description": "Am VAG-Betriebshof Heinrich-Altes-Straße in Nürnberg werden die Abteilungen des Fachbereichs FA Fahrweg zusammengelegt. Um dies zu realisieren, wird gegenüber des Bestandsgebäudes Bau 5 ein Neubau mit Kantine, Werkstätten und Lagerbereichen errichtet (Bau 11 ). Außerdem soll parallel zum Neubau Bau 11 ein Teilbereich des Bestandsgebäudes Bau 5 umgebaut werden. \n\nDie ausgeschriebenen Leistungen betreffen das Vergabepaket 428 Prozessnetzwerk mit folgendem Auftragsumfang: \n\n- Lieferung und Montage von ODF-Verteilern \n- Konfektionierung und Fusionsspleiß von Verbindungen sowie Lieferung von LWL-Pigtails\n- Verlegung der Fasern im Verteiler, inklusive Montage- und Befestigungsmaterial \n- OTDR-Messung von Singlemode-Fasern mit Einzelberichten (PDF) und Originaldateien (SOR) \n- Bestands- und Anlagendokumentation als PDF und bearbeitbare Datei",
+   "main_cpv": "45314320",
+   "cpv": [
+    "45314320"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "",
+   "deadline": "2027-01-19",
+   "start": "2027-02-22",
+   "end": "2027-03-25",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.deutsche-evergabe.de/dashboards/dashboard_off/8cbe4a2a-6fba-4710-ba85-fb9c4eafda11",
+   "sme": false
+  },
+  {
+   "notice": "f4d21ffb-2574-4908-af4a-c75e253a7a77",
+   "version": "01",
+   "issued": "2026-11-06",
+   "buyer": "Rummelsberger Diakonie e.V.",
+   "project": "Neubau Wohnheim für 24 Menschen mit Behinderung - Haus 3",
+   "title": "Neubau Wohnheim für 24 Menschen mit Behinderung - Haus 3: 09.50 Blitzschutz- und Erdungsanlage",
+   "description": "09.50 Blitzschutz- und Erdungsanlage",
+   "main_cpv": "45312310",
+   "cpv": [
+    "45312310"
+   ],
+   "nuts": [
+    "DE25B"
+   ],
+   "city": "Hilpoltstein",
+   "deadline": "2027-01-20",
+   "start": "2027-02-01",
+   "end": "2028-10-31",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=331810",
+   "sme": true
+  },
+  {
+   "notice": "99a9b6df-b11d-4e5a-80e7-8414272e6560",
+   "version": "01",
+   "issued": "2026-12-09",
+   "buyer": "Regens-Wagner-Stiftung Michelfeld als Rechtsträger von Regens Wagner Michelfeld vertreten durch die Direktion der Regens-Wagner-Stiftungen",
+   "project": "PV-Anlage",
+   "title": "PV-Anlage: MI38_BAY100 – Neubau eines Wohnheims und einer Förderstätte von …",
+   "description": "MI38_BAY100 – Neubau eines Wohnheims und einer Förderstätte von Regens Wagner in Bayreuth. Lieferung, Montage und Inbetriebnahme einer Photovoltaikanlage mit ca. 43 kWp auf den Dachflächen einschließlich der zugehörigen Montage- und Elektroinstallationsarbeiten gemäß Leistungsverzeichnis.",
+   "main_cpv": "45311000",
+   "cpv": [
+    "45311000",
+    "09331200",
+    "09332000"
+   ],
+   "nuts": [
+    "DE242"
+   ],
+   "city": "Bayreuth",
+   "deadline": "2027-01-21",
+   "start": "2027-05-03",
+   "end": "2028-03-12",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332741",
+   "sme": true
+  },
+  {
+   "notice": "118c8e2d-c749-428c-98ab-fe4f580637e3",
+   "version": "01",
+   "issued": "2026-12-15",
+   "buyer": "Klinikum Nürnberg",
+   "project": "Neubau \"Zentrum für seelische Gesundheit\" am Klinikum Nürnberg - Medienanbindungen TW & Heizung",
+   "title": "Neubau \"Zentrum für seelische Gesundheit\" am Klinikum Nürnberg - Medienanbindungen TW & Heizung: ca. 100 m Demontage TW-Leitungen DN 50",
+   "description": "ca. 100 m Demontage TW-Leitungen DN 50 \nca. 6 Stück Demontage TW-Armaturen bis DN 50\nca. 200 m Rohrleitungen aus Edelstahl, genutet DN 100\nca. 150 Stück Form- und Verbindundungsstücke\nca. 8 Stück Absperrarmaturen TW\nca. 200 m Rohrdämmung für TW-Leitungen DN 100\nca. 170 m Rohrleitungen Stahlrohr DN 125 - Heizung\nca. 45 Stück Form- und Verbindungsstücke DN 125 \nca. 5 Stück Absperrarmaturen DN 125 - Heizung\nca. 200 m Rohrdämmung für Heizungsleitungen DN 125",
+   "main_cpv": "45215100",
+   "cpv": [
+    "45215100",
+    "45315000",
+    "45331000",
+    "45331231",
+    "45332000",
+    "45332200",
+    "45332300",
+    "45332400"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "",
+   "deadline": "2027-01-22",
+   "start": "2027-04-05",
+   "end": "2027-07-02",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.deutsche-evergabe.de/dashboards/dashboard_off/118c8e2d-c749-428c-98ab-fe4f580637e3",
+   "sme": false
+  },
+  {
+   "notice": "ecb85987-294b-4730-8fdc-4d971310078a",
+   "version": "01",
+   "issued": "2026-12-03",
+   "buyer": "Rummelsberger Diakonie e.V.",
+   "project": "Neubau Wohnheim und Förderstätte",
+   "title": "Neubau Wohnheim und Förderstätte: 09.68 Photovoltaik Anlage",
+   "description": "09.68 Photovoltaik Anlage",
+   "main_cpv": "45317000",
+   "cpv": [
+    "45317000"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-22",
+   "start": "2027-05-03",
+   "end": "2027-05-21",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332520",
+   "sme": true
+  },
+  {
+   "notice": "5313d9a8-b5a5-4185-8ac0-334d52d18015",
+   "version": "01",
+   "issued": "2026-11-18",
+   "buyer": "Staatliches Bauamt Bayreuth",
+   "project": "26E Nieder und Mittelspannungsanlagen",
+   "title": "26E Nieder und Mittelspannungsanlagen: 1 St. Mittelspannungsschaltanlage 24kV mit 8 Schaltfeldern",
+   "description": "1 St. Mittelspannungsschaltanlage 24kV mit 8 Schaltfeldern\nca. 1.500 m Kabel 24kV\n1 St. Trafostation als Fertigteilgebäude mit Transformator 800 kVA\n1 St. Niederspannungshauptverteilung\n1 St. Netzersatzanlage 750 kVA",
+   "main_cpv": "45311000",
+   "cpv": [
+    "45311000"
+   ],
+   "nuts": [
+    "DE242"
+   ],
+   "city": "Bayreuth",
+   "deadline": "2027-01-26",
+   "start": "2027-04-05",
+   "end": "2028-06-30",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/305970",
+   "sme": false
+  },
+  {
+   "notice": "b9452ef7-d543-4561-8a46-faa967425461",
+   "version": "01",
+   "issued": "2026-12-04",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Elektroinstallation",
+   "title": "Elektroinstallation: Lieferung, Montage und Inbetriebnahme von Elektroinstallation /NSHV/ …",
+   "description": "Lieferung, Montage und Inbetriebnahme von Elektroinstallation /NSHV/ Beleuchtung / \nTrassen / Datentechnik für eine Energiezentrale und eine Logistikzentrale. \n-2 Niederspannungshauptverteilung AV und SV \n-2 Gebäudehauptverteilungen AV und SV \n-1 Datenknoten \n-2 Datenräume \n-Beleuchtung Allgemein und SIcherheitsbeleuchtung \n-Doppelboden \n-Trassen \n-Elektroinstallation \n-Verkabelung",
+   "main_cpv": "45311200",
+   "cpv": [
+    "45311200"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-26",
+   "start": "2027-03-29",
+   "end": "2029-07-31",
+   "duration": "",
+   "value": 5157822.98,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/302260",
+   "sme": false
+  },
+  {
+   "notice": "9481243d-3522-46bf-a246-e149a18f8329",
+   "version": "01",
+   "issued": "2026-12-08",
+   "buyer": "Rummelsberger Diakonie e.V.",
+   "project": "Neubau Wohnheim und Förderstätte",
+   "title": "Neubau Wohnheim und Förderstätte: 09.53 Elektro",
+   "description": "09.53 Elektro",
+   "main_cpv": "45310000",
+   "cpv": [
+    "45310000"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-26",
+   "start": "2027-03-29",
+   "end": "2028-08-11",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332688",
+   "sme": true
+  },
+  {
+   "notice": "0b83b94f-57a3-4964-8941-f66e90516458",
+   "version": "01",
+   "issued": "2026-12-03",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Schwerpunktstation ELT und Daten",
+   "title": "Schwerpunktstation ELT und Daten: Aufbau und Inbetriebnahme von zwei Niederspannungsschaltanlagen sowie …",
+   "description": "Aufbau und Inbetriebnahme von zwei Niederspannungsschaltanlagen sowie Datentechnik und Zutrittskontrolle in einem Parkhaus inkl. Ausbau der Räume mit Trassen und Doppelboden",
+   "main_cpv": "45311200",
+   "cpv": [
+    "45311200"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-26",
+   "start": "2027-04-30",
+   "end": "2029-03-29",
+   "duration": "",
+   "value": 575249.62,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/300744",
+   "sme": false
+  },
+  {
+   "notice": "bd8520ef-de57-4aaa-ad90-e2f7f41187cd",
+   "version": "01",
+   "issued": "2026-12-04",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Schwerpunktstation MS und Trafo",
+   "title": "Schwerpunktstation MS und Trafo: Aufbau und Inbetriebnahme von zwei Mittelspannungsschaltanlagen sowie …",
+   "description": "Aufbau und Inbetriebnahme von zwei Mittelspannungsschaltanlagen sowie zugehörigen Transformatoren in einem Parkhaus inkl. Ausbau der Räume mit Trassen und Doppelboden",
+   "main_cpv": "45315500",
+   "cpv": [
+    "45315500"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-26",
+   "start": "2027-04-30",
+   "end": "2029-03-29",
+   "duration": "",
+   "value": 804028.81,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/300742",
+   "sme": false
+  },
+  {
+   "notice": "696a9c11-d65c-4d17-8da1-af7627984723",
+   "version": "01",
+   "issued": "2026-12-15",
+   "buyer": "Bezirk Oberfranken, namens und im Auftrag der Gesundheitseinrichtungen des Bezirks Oberfranken (GeBO)",
+   "project": "NKJP_480_GLT_Gebäudeleittechnik",
+   "title": "NKJP_480_GLT_Gebäudeleittechnik: Installation eines Gebäudeautomationssystem mit:",
+   "description": "Installation eines Gebäudeautomationssystem mit:\n- 2 Automationsschwerpunkte\n- 2 BACnet-fähige DDC-Controller\n- 1 17-Zoll-Touchpanel PC's\n- ca. 600 physikalische Datenpunkte\n- ca. 2700 kommunikative Datenpunkte zum großen Teil KNX TP\n- ca. 29 km Verkabelung\n- ca. 570 Feldgeräte\n- Einbindung in Bestands-GLT\n- zugehörige Dienstleistungen",
+   "main_cpv": "45315700",
+   "cpv": [
+    "45315700"
+   ],
+   "nuts": [
+    "DE242",
+    "DE242"
+   ],
+   "city": "Bayreuth",
+   "deadline": "2027-01-28",
+   "start": "2027-03-22",
+   "end": "2029-06-04",
+   "duration": "",
+   "value": null,
+   "docs": "https://xvergabe.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a17d77a653-1ab9a293ab8b19f3&",
+   "sme": false
+  },
+  {
+   "notice": "464aadb1-74ae-41e5-acc6-49d9d595d476",
+   "version": "03",
+   "issued": "2026-12-03",
+   "buyer": "Bundesanstalt für Immobilienaufgaben",
+   "project": "Offenes Verfahren (EU-weit) zur Vergabe von Wartungs- und Prüfleistungen für hand- und kraftbetätigte Anlagen, mit und ohne Feststellanlagen in Bayern (VOEK 280-26)",
+   "title": "Vergabe von Wartungs- und Prüfleistungen für hand- und kraftbetätigte Anlagen, mit und ohne Feststellanlagen in Nürnberg, München und Schwandorf",
+   "description": "Es sind folgende Leistungen\n- Wartung, Inspektion und Dokumentation der hand- und kraftbetätigten Anlagen\n(Erfolgt durch die AN, im Intervall: einmal jährlich, in Abhängigkeit der letzten Wartung.)\n- Wartung, Inspektion und Dokumentation von Feststellanlagen\n(Erfolgt durch die AN, im Intervall: einmal jährlich, in Abhängigkeit der letzten Wartung.\nDabei hat die AN auch mind. eine Funktionsprüfung der Feststellanlage durchzuführen.)\n- Funktionsprüfung von Feststellanlagen (FSA)\n(Erfolgt durch den Nutzer bzw. die AG.\nJedoch hat der AN, eine der notwendigen Funktionsprüfungen, zeitgleich mit der Wartung durchzuführen.)\n- Sicherheitstechnische Prüfung\n(Erfolgt durch die AN, im Intervall: einmal jährlich, in Abhängigkeit der letzten Prüfung. Sie ist nach ASR A1.7 durchzuführen und muss mindestens den Leistungsinhalten der aktuell gültigen Muster- Prüflisten gemäß DGUV Grundsatz 308-006 entsprechen und ist zeitgleich mit der Wartung durchzuführen.)\n- Prüfung nach DGUV - Vorschrift 4\n(Erfolgt durch die AN, im Intervall: alle 4 Jahre, in Abhängigkeit der letzten Prüfung.  Jedoch nur für die Anlagen in diesem LV (d. h. für die jeweilige Anlage selbst, bis\nAnschlussklemme bzw. Steckdose). Die DGUV - Prüfung für die anderen elektrischen\nAnlagen wie z. B. Hauptverteilung, Unterverteilung, Lichtschalter, Steckdosen wird von\neiner anderen AN durchgeführt. Die Prüfung nach DGUV - Vorschrift 4 ist zeitgleich mit der Wartung durchzuführen.)\n- zusätzliche Dokumentation (detaillierte Bestandslisten)\n(Die AN erstellt und pflegt nach Vorgabe der AG, die detaillierten Bestandslisten (gem. Beispiel, siehe Anlage C-04-Muster - Bestandsliste v. d. AN zu pflegen) für die hand- und kraftbetätigten Anlagen. Für jedes Gebäude in der WE, erstellt die AN eine separate, detaillierte Bestandsliste.)\n\nan insgesamt \n87 Stück hand- und kraftbetätigten Anlagen, davon 82 Türen und 5 Tore \ndurchzuführen. \n---\nDer Auftrag umfasst folgende Bedarfsleistungen:\n- zusätzliche Funktionsprüfung einer Feststellanlage für Türen\n- Erstellung von Betriebs/ Prüfbüchern\n- Bereitstellung von Hubarbeitsbühnen oder vergleichbare Arbeitsmittel\n- Stundenverrechnungssätze für Instandsetzungsleistungen\n- Zuschlagssätze (in %) für Leistungen außerhalb der betriebsüblichen Arbeitszeit \n- Fahrtkostenpauschale\n---\nWeitere Angaben sind dem Vertrag und seinen Anlagen zu entnehmen.",
+   "main_cpv": "50711000",
+   "cpv": [
+    "50711000"
+   ],
+   "nuts": [
+    "DE254",
+    "DE212",
+    "DE239"
+   ],
+   "city": "",
+   "deadline": "2027-01-28",
+   "start": "2027-07-01",
+   "end": "2031-06-30",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.evergabe-online.de/tenderdocuments.html?id=911446",
+   "sme": true
+  },
+  {
+   "notice": "f94383aa-0a42-479c-b82e-ee0ba28aab66",
+   "version": "01",
+   "issued": "2026-11-19",
+   "buyer": "Staatliches Bauamt Bayreuth",
+   "project": "26E Elektro Sicherheits u Inf Anlagen",
+   "title": "26E Elektro Sicherheits u Inf Anlagen: Ca. 1 St 20 kV-Mittelspannungsschaltanlage, bestehend aus 8 Feldern",
+   "description": "Ca. 1 St 20 kV-Mittelspannungsschaltanlage, bestehend aus 8 Feldern\nCa. 3 St 1.000 kVA Transformatoren\nCa. 1 St 2.000 kVA Ersatzstromaggregat samt Vorratstankanlage 2 x 20.000 Liter\nCa. 10 st Zentralbatterieanlagen Sicherheitsbeleuchtung mit 21 Unterstationen\nCa. 18 St USV-Anlagen 60 kVA\nCa. 1 St NSHV Allgemeinversorgung, bestehend aus 13 Feldern\nCa. 1 St NSHV Ersatzversorgung, bestehend aus 13 Feldern\nCa. 20 St GHV Allgemeinversorgung / Ersatznetzversorgung\nCa. 1.000 m Verlegesysteme als Kabeltrassen\nCa. 4.000 m Verlegesysteme als Gitterrinnen\nCa. 200 km Kabel-/Leitungen in verschiedenen Verlegearten\nCa. 4.000 St Leuchten in verschiedenen Ausführungen\nCa. 470 St Haftraumkommunikationsterminals\nCa. 900 St Videokameras in verschiedenen Ausführungen\nCa. 180 St Verteiler Datennetz\nCa. 500 St Offline-Transponder Türbeschlag\nCa. 1 St Schlüsselfachanlage mit 296 Fächern\nCa. 4 St Halbschrankenanlagen\nCa. 1 psch Werkstatt- und Montageplanung\nCa. 1 psch Technische Dokumentation",
+   "main_cpv": "45216113",
+   "cpv": [
+    "45216113",
+    "45311000"
+   ],
+   "nuts": [
+    "DE24D"
+   ],
+   "city": "Marktredwitz",
+   "deadline": "2027-03-09",
+   "start": "2027-05-10",
+   "end": "2030-05-17",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/306380",
+   "sme": false
+  }
+ ]
+}

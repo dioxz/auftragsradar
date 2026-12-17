@@ -1,0 +1,234 @@
+{
+ "date": "2026-12-17",
+ "trade": "schreiner",
+ "region": "franken",
+ "tenders": [
+  {
+   "notice": "c0e5ece7-5fb7-480c-8560-b7ee848a64e8",
+   "version": "01",
+   "issued": "2026-11-27",
+   "buyer": "Landkreis Wunsiedel i. Fichtelgebirge",
+   "project": "Sanitärtrennwände",
+   "title": "Sanitärtrennwände: G 011 Sanitärtrennwände",
+   "description": "G 011 Sanitärtrennwände",
+   "main_cpv": "45000000",
+   "cpv": [
+    "45000000",
+    "45421141",
+    "45332400"
+   ],
+   "nuts": [
+    "DE24D"
+   ],
+   "city": "Selb",
+   "deadline": "2027-01-14",
+   "start": "2027-06-14",
+   "end": "2027-06-21",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/306405",
+   "sme": false
+  },
+  {
+   "notice": "dc8d8d96-8c11-4510-8d15-f0da3aee48b3",
+   "version": "01",
+   "issued": "2026-11-19",
+   "buyer": "Stadt Erlangen - Amt 24",
+   "project": "WC-Trennwände 2. BA",
+   "title": "WC-Trennwände 2. BA: WC-Trennwände: ca. 140 m² Sanitärtrennwände, wasserbeständiger …",
+   "description": "WC-Trennwände: ca. 140 m² Sanitärtrennwände, wasserbeständiger Kern+HPL-Beschichtung, Alumiunium-Profile",
+   "main_cpv": "45421141",
+   "cpv": [
+    "45421141"
+   ],
+   "nuts": [
+    "DE252"
+   ],
+   "city": "Erlangen",
+   "deadline": "2027-01-14",
+   "start": "2027-02-25",
+   "end": "2027-05-11",
+   "duration": "",
+   "value": 1.0,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/306053",
+   "sme": true
+  },
+  {
+   "notice": "a5713193-c2ea-4651-be83-b28a99da0763",
+   "version": "01",
+   "issued": "2026-12-15",
+   "buyer": "Stadt Rödental",
+   "project": "ZV - Rödental - Generalsanierung Rathaus - Systemtrennwände",
+   "title": "ZV - Rödental - Generalsanierung Rathaus - Systemtrennwände: System-Trennwände mit Doppelverglasung RwP = 47 dB    ca. 21 qm",
+   "description": "System-Trennwände mit Doppelverglasung RwP = 47 dB    ca. 21 qm\n\nSystem-Trennwände als Nur-Glas-Konstruktion RwP = 42 dB    ca. 595 qm\n\nmit integrierten 38 Stück geschlossenen Zugangstüren mit Oberblende und Seitenteil sowie 19 Stück Verbindungstüren als Rohrrahmentüren mit Glasfüllung",
+   "main_cpv": "45421152",
+   "cpv": [
+    "45421152"
+   ],
+   "nuts": [
+    "DE247"
+   ],
+   "city": "Rödental",
+   "deadline": "2027-01-18",
+   "start": "2027-04-26",
+   "end": "2027-10-22",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.tender24.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a274de2f6d-774cbea7f2ddb91b",
+   "sme": true
+  },
+  {
+   "notice": "5c5ad0fe-d268-449b-809f-97cdb84dc8be",
+   "version": "01",
+   "issued": "2026-11-30",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Aussentueren Fenster Rolltor",
+   "title": "Aussentueren Fenster Rolltor: 9 einflügelige Stahlblatttüren, 6 doppelflügelige Stahlblatttüren, 11 …",
+   "description": "9 einflügelige Stahlblatttüren, 6 doppelflügelige Stahlblatttüren, 11 doppelflügelige Traforaumtüren mit Lüftungsgittern, ein Rolltor, ein Fenster mit Metallfüllung. Teilweise Einbau in die EMV-Schutzhülle des Gebäudes.",
+   "main_cpv": "45421130",
+   "cpv": [
+    "45421130",
+    "45421148"
+   ],
+   "nuts": [
+    "DE252"
+   ],
+   "city": "Erlangen",
+   "deadline": "2027-01-19",
+   "start": "2027-04-12",
+   "end": "2028-12-15",
+   "duration": "",
+   "value": 502521.01,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/299290",
+   "sme": false
+  },
+  {
+   "notice": "3c7a25a3-4082-452d-aa99-e47c8e90d350",
+   "version": "01",
+   "issued": "2026-11-25",
+   "buyer": "Staatliches Bauamt Bayreuth",
+   "project": "26E Tischlerarbeiten Innentueren",
+   "title": "26E Tischlerarbeiten Innentueren: ca. 660 St. Holzinnentüren insgesamt,",
+   "description": "ca. 660 St. Holzinnentüren insgesamt, \ndavon ca. 50 St. Glasausschnitt, \nca. 340 St. sind für die Sanitärräume und WCs sind Feuchtraumtüren,\nca. 35 St. für Duschräume und Räume mit Nassraum-Anspruch sind Nassraumtüren aus Kunststoff \n2 St. Schiebetüren und 5 St. Türen mit Strahlenschutzanforderung",
+   "main_cpv": "45216113",
+   "cpv": [
+    "45216113",
+    "45421000"
+   ],
+   "nuts": [
+    "DE24D"
+   ],
+   "city": "Marktredwitz",
+   "deadline": "2027-01-26",
+   "start": "2027-03-25",
+   "end": "2028-09-08",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/306731",
+   "sme": false
+  },
+  {
+   "notice": "0089e6c3-842c-4499-91d5-2bfa347c98ce",
+   "version": "01",
+   "issued": "2026-12-14",
+   "buyer": "Markt  Sugenheim",
+   "project": "Generalsanierung und Erweiterung der Grundschule Sugenheim mit Turnhalle und Hort, BA3 - hier: LV 309 Trockenbauarbeiten",
+   "title": "LV 309 Trockenbauarbeiten",
+   "description": "Der Markt Sugenheim plant die Generalsanierung und Erweiterung der Ehegrundschule, sowie der zugehörigen Sporthalle und Hort in Sugenheim.Dafür werden hier die Leistungen für den 3. BA  - die Sporthalle - für LV 309 Trockenbauarbeiten ausgeschrieben.Grobmassen:Trockenbauarbeiten in den Nebenräumen bei Sanierung Sporthalle von 1975ca. 134 qm abgehängte GK- und GK-Akustik-Deckenca. 243 qm GK-Ständerwändeca. 92 qm GK-Vorsatzschalen",
+   "main_cpv": "45214210",
+   "cpv": [
+    "45214210",
+    "45212225",
+    "45421141",
+    "45421152",
+    "45421146",
+    "45430000"
+   ],
+   "nuts": [
+    "DE25A"
+   ],
+   "city": "Sugenheim",
+   "deadline": "2027-01-26",
+   "start": "2027-03-22",
+   "end": "2027-11-05",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332889",
+   "sme": true
+  },
+  {
+   "notice": "aa237f48-b470-4e14-ac95-736917255065",
+   "version": "01",
+   "issued": "2026-12-07",
+   "buyer": "Handwerkskammer für Oberfranken",
+   "project": "BZ BA-304.1",
+   "title": "BZ BA-304.1 / Fenster-Türelemente/Profilglas",
+   "description": "Die Handwerkskammer für Oberfranken mit Sitz in Bayreuth plant die Errichtung eines Bildungszentrums am Standort Bamberg.\n\nDie nach diesem Leistungsverzeichnis zu erbringenden Leistungen beschreiben\n- Fenster / Türelemente\n * Allgemeines\n * Fensterkonstruktionen\n * Außentürkonstruktonen\n * P / R Konstruktionen\n * Profilverglasungen\n * Ausstattungen\n- Arbeiten zum Nachweis\n\nLeistungen gemäß VOB Teil B und C, insbesondere DIN 18299 „Allgemeine Regelungen für Bauarbeiten jeder Art“. Einhaltung aller einschlägigen Vorschriften: ArbStättV, DGUV, TRBS, StVO, StVZO, LBO Bayern, BayBO, WHG, AwSV, KrWG, Baustellenverordnung (BaustellV).",
+   "main_cpv": "45421130",
+   "cpv": [
+    "45421130"
+   ],
+   "nuts": [
+    "DE241"
+   ],
+   "city": "",
+   "deadline": "2027-01-29",
+   "start": "2027-05-03",
+   "end": "2028-02-11",
+   "duration": "",
+   "value": 1168232.42,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332270",
+   "sme": true
+  },
+  {
+   "notice": "af8d27f8-53c9-469f-a53c-0961e795abd5",
+   "version": "01",
+   "issued": "2026-12-02",
+   "buyer": "Handwerkskammer für Oberfranken",
+   "project": "BZ BA-304.2 / Toranlage",
+   "title": "BZ BA-304.2 / Toranlage: Die Handwerkskammer für Oberfranken mit Sitz in Bayreuth plant die …",
+   "description": "Die Handwerkskammer für Oberfranken mit Sitz in Bayreuth plant die Errichtung eines Bildungszentrums am Standort Bamberg.\nDie nach diesem Leistungsverzeichnis zu erbringenden Leistungen beschreiben\n\n- Toranlagen\n* Faltschiebetore\n* Sektionaltore\n* Rolltore\n\nLeistungen gemäß VOB Teil B und C, insbesondere DIN 18299 „Allgemeine Regelungen für Bauarbeiten jeder Art“. Einhaltung\naller einschlägigen Vorschriften: ArbStättV, DGUV, TRBS, StVO, StVZO, LBO Bayern, BayBO, WHG, AwSV, KrWG, Baustellenverordnung (BaustellV).",
+   "main_cpv": "45421130",
+   "cpv": [
+    "45421130"
+   ],
+   "nuts": [
+    "DE241"
+   ],
+   "city": "Bamberg",
+   "deadline": "2027-02-02",
+   "start": "2027-05-03",
+   "end": "2029-04-20",
+   "duration": "",
+   "value": 448002.3,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332519",
+   "sme": true
+  },
+  {
+   "notice": "5a172fe6-ab6f-4e28-b52b-0e2e50751d28",
+   "version": "01",
+   "issued": "2026-12-10",
+   "buyer": "Landkreis Wunsiedel i. Fichtelgebirge",
+   "project": "G 010 Tischlerarbeiten Innentüren",
+   "title": "G 010 Tischlerarbeiten Innentüren: Lieferung und Montage von Innentüren und Einbauten",
+   "description": "Lieferung und Montage von Innentüren und Einbauten",
+   "main_cpv": "45000000",
+   "cpv": [
+    "45000000",
+    "45420000",
+    "45421131"
+   ],
+   "nuts": [
+    "DE24D"
+   ],
+   "city": "Selb",
+   "deadline": "2027-02-02",
+   "start": "2027-05-10",
+   "end": "2027-11-26",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/307357",
+   "sme": false
+  }
+ ]
+}

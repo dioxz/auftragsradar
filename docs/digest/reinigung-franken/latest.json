@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-17",
+ "trade": "reinigung",
+ "region": "franken",
+ "tenders": [
+  {
+   "notice": "fe41987b-819b-43d4-a706-a40f27f3fc49",
+   "version": "01",
+   "issued": "2026-11-25",
+   "buyer": "Freistaat Bayern vertreten durch das Bayerische Landesamt für Steuern - Zentrale Vergabestelle -",
+   "project": "Unterhaltsreinigung für das ADBV Schwabach + Glas- und Rahmenreinigung für das ADBV und FA Schwabach",
+   "title": "Glas- und Rahmenreinigung für das ADBV und FA Schwabach",
+   "description": "Glas- und Rahmenreinigung für das Amt für Digitalisierung, Breitband und Vermessung Schwabach (Theodor-Heuss-Straße 61) und das Finanzamt Mittelfranken-Ost, Standort Schwabach (Theodor-Heuss-Straße 63)",
+   "main_cpv": "90911300",
+   "cpv": [
+    "90911300"
+   ],
+   "nuts": [
+    "DE255"
+   ],
+   "city": "Schwabach",
+   "deadline": "2027-01-11",
+   "start": "2027-05-01",
+   "end": "2033-04-30",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.evergabe.bayern.de/evergabe.bieter/api/supplier/external/deeplink/subproject/231cead1-6abf-4d80-80c0-aeef37a361c0",
+   "sme": false
+  },
+  {
+   "notice": "fe41987b-819b-43d4-a706-a40f27f3fc49",
+   "version": "01",
+   "issued": "2026-11-25",
+   "buyer": "Freistaat Bayern vertreten durch das Bayerische Landesamt für Steuern - Zentrale Vergabestelle -",
+   "project": "Unterhaltsreinigung für das ADBV Schwabach + Glas- und Rahmenreinigung für das ADBV und FA Schwabach",
+   "title": "Unterhaltsreinigung für das ADBV Schwabach",
+   "description": "Unterhaltsreinigung für das Amt für Digitalisierung, Breitband und Vermessung Schwabach (Theodor-Heuss-Straße 61)",
+   "main_cpv": "90911200",
+   "cpv": [
+    "90911200"
+   ],
+   "nuts": [
+    "DE255"
+   ],
+   "city": "Schwabach",
+   "deadline": "2027-01-11",
+   "start": "2027-05-01",
+   "end": "2033-04-30",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.evergabe.bayern.de/evergabe.bieter/api/supplier/external/deeplink/subproject/231cead1-6abf-4d80-80c0-aeef37a361c0",
+   "sme": false
+  },
+  {
+   "notice": "95828d3a-34f6-4cb5-aad7-926a3f415400",
+   "version": "01",
+   "issued": "2026-12-10",
+   "buyer": "Stadt Nürnberg Hochbauamt",
+   "project": "Umbau zu einem Kinder- und Jugendhaus und einem Kinderhort, Untere Talgasse 8, 90403 Nürnberg, Baureinigung",
+   "title": "Umbau zu einem Kinder- und Jugendhaus und einem Kinderhort, Untere Talgasse 8, 90403 Nürnberg, Baureinigung: Die Stadt Nürnberg - vertreten durch das Hochbauamt der Stadt …",
+   "description": "Die Stadt Nürnberg - vertreten durch das Hochbauamt der Stadt Nürnberg - führt im Herrenschießhaus und dem anschließenden Speichergebäude in der Unteren Talgasse 8 in Nürnberg den Umbau zu einem Kinder- und Jugendhaus und einem Kinderhort durch.\nDas Anwesen der Unteren Talgasse 8 ist ein hochrangiges Baudenkmal der Stadt Nürnberg. Ein Naturdenkmal, eine ca. 300 Jahre alte Platane, befindet sich im alten Schießgraben des Anwesens.\nDurch die Baumaßnahme des ehemaligen Herrenschießhauses werden für das Jugendamt zwei neue wichtige Einrichtungen im Bereich der Altstadt entstehen. Im EG und der historischen Säulenhalle wird ein Kinder- und Jugendhaus zu finden sein, sowie im Obergeschoss ein Kinderhort.",
+   "main_cpv": "45000000",
+   "cpv": [
+    "45000000",
+    "90911200"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-12",
+   "start": "2027-03-01",
+   "end": "2027-03-19",
+   "duration": "",
+   "value": null,
+   "docs": "https://bieterzugang.deutsche-evergabe.de/evergabe.bieter/api/supplier/external/deeplink/subproject/e81c806d-3b30-42ea-9479-7f8300af0ae8",
+   "sme": false
+  }
+ ]
+}
