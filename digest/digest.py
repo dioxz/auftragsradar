@@ -275,11 +275,11 @@ def render(lots, trade, region, today):
 *{{box-sizing:border-box;border-radius:0}}
 body{{margin:0;background:#fff;color:#0b0f14;font:15px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif}}
 .w{{max-width:1120px;margin:0 auto;padding:0 24px}}
-.bar{{background:#0b0f14;color:#fff;border-top:4px solid #c8102e}}
+.bar{{background:#0b0f14;color:#fff}}
 .bar .w{{display:flex;justify-content:space-between;align-items:baseline;padding-top:14px;padding-bottom:14px}}
 .logo{{font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}}
-.meta{{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#aab4c0}}
-h1{{font-size:30px;line-height:1.15;margin:28px 0 4px;font-weight:700;letter-spacing:-.01em}}
+.meta{{font:italic 13px/1.4 Georgia,'Times New Roman',serif;color:#aab4c0}}
+h1{{font-size:30px;line-height:1.15;margin:28px 0 24px;font-weight:700;letter-spacing:-.01em}}
 .lead{{margin:0 0 24px;color:#3b4652}}
 .kpi{{display:grid;grid-template-columns:repeat(4,1fr);border:2px solid #0b0f14}}
 .kpi div{{padding:16px 18px;border-right:1px solid #0b0f14}} .kpi div:last-child{{border-right:0}}
@@ -290,24 +290,23 @@ h2{{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:40px 0 0
 table{{width:100%;border-collapse:collapse;font-size:14px}}
 th{{text-align:left;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#3b4652;padding:10px 10px;border-bottom:1px solid #0b0f14}}
 td{{padding:12px 10px;border-bottom:1px solid #d5dbe1;vertical-align:top}}
-td small,.pick small{{display:block;color:#5a6672;font-size:12px;margin-top:2px}}
+td small,.pick small{{display:block;color:#5a6672;font:13px/1.4 Georgia,'Times New Roman',serif;margin-top:3px}}
 .nw{{white-space:nowrap}}
 .due{{display:inline-block;font-weight:700;padding:1px 6px;font-variant-numeric:tabular-nums}}
 .u1{{background:#c8102e;color:#fff}} .u2{{background:#f2c200;color:#0b0f14}} .u3{{border:1px solid #0b0f14}}
 .tag{{display:inline-block;border:1px solid #0b6b3a;color:#0b6b3a;font-size:11px;font-weight:700;letter-spacing:.06em;padding:1px 5px}}
 a{{color:#0b0f14;font-weight:700;text-decoration:none;border-bottom:2px solid #c8102e}}
-.key{{font-size:12px;color:#3b4652;margin:10px 0 0}} .key .due{{margin:0 4px}}
+.key{{font:13px/1.5 Georgia,'Times New Roman',serif;color:#3b4652;margin:10px 0 0}} .key .due{{margin:0 4px}}
 .picks{{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #0b0f14}}
 .pick{{padding:16px 18px 18px 0;border-bottom:1px solid #d5dbe1}} .pick:nth-child(odd){{padding-right:24px;border-right:1px solid #d5dbe1}} .pick:nth-child(even){{padding-left:24px}}
 .pick-h{{display:flex;justify-content:space-between;gap:12px}} .pick-h small{{display:none}} .pick p{{margin:8px 0 10px;font-size:14px}}
-.foot{{margin:44px 0 40px;padding-top:12px;border-top:2px solid #0b0f14;font-size:12px;color:#3b4652}}
+.foot{{margin:44px 0 40px;padding-top:12px;border-top:2px solid #0b0f14;font:13px/1.5 Georgia,'Times New Roman',serif;color:#3b4652}}
 @media (max-width:760px){{.kpi,.picks{{grid-template-columns:1fr 1fr}} .pick{{border-right:0!important;padding:14px 0!important}}}}
 @media print{{.bar,.kpi .hot,.u1,.u2{{-webkit-print-color-adjust:exact;print-color-adjust:exact}}}}
 </style>
-<div class=bar><div class=w><span class=logo>{e(BRAND)}</span><span class=meta>Lagebericht &middot; KW {week} &middot; {de_date(tday)}</span></div></div>
+<div class=bar><div class=w><span class=logo>{e(BRAND)}</span><span class=meta>Lagebericht KW {week}, {de_date(tday)}</span></div></div>
 <div class=w>
 <h1>{e(trade['name'])}: Ihre öffentlichen Aufträge in {e(region['name'])}</h1>
-<p class=lead>Alles, was diese Woche offen ist. Sortiert nach Frist, mit Link zu den Unterlagen.</p>
 <div class=kpi>
 <div><b>{len(lots)}</b><span>{'Auftrag wartet' if len(lots) == 1 else 'Aufträge warten'} auf Ihr Angebot</span></div>
 <div><b>{len(sme)}</b><span>{'passt' if len(sme) == 1 else 'passen'} zu Betrieben Ihrer Größe</span></div>
@@ -317,8 +316,8 @@ a{{color:#0b0f14;font-weight:700;text-decoration:none;border-bottom:2px solid #c
 <h2>Offene Ausschreibungen &middot; nach Frist</h2>
 <table><tr><th>Auftrag &middot; Auftraggeber</th><th>Ort</th><th>Abgabe bis</th><th>Ausführung</th><th>Größe</th><th>Für KMU</th><th></th></tr>{rows}</table>
 <p class=key>Frist: <span class="due u1">unter 2 Wochen</span><span class="due u2">unter 4 Wochen</span><span class="due u3">mehr Zeit</span> &middot; KMU: Der Auftraggeber wünscht sich ausdrücklich kleine und mittlere Betriebe.</p>
-{('<h2>Unsere Auswahl für kleinere Betriebe</h2><div class=picks>' + picks + '</div>') if picks else ''}
-<div class=foot><b>{e(BRAND)}</b> &middot; Jeden Montag die öffentlichen Aufträge für Ihr Gewerk. Quelle: Bekanntmachungsservice des Bundes (oeffentlichevergabe.de).</div>
+{('<h2>Für kleinere Betriebe</h2><div class=picks>' + picks + '</div>') if picks else ''}
+<div class=foot><b>{e(BRAND)}</b> &middot; Quelle: Bekanntmachungsservice des Bundes (oeffentlichevergabe.de). Alle Angaben ohne Gewähr, maßgeblich sind die Unterlagen des Auftraggebers.</div>
 </div>
 </html>"""
 
