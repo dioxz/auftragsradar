@@ -1,2 +1,5 @@
 .digest-cache/
 __pycache__/
+letters/out/
+letters/recipients.json
+letters/sender.json

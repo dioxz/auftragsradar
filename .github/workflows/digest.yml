@@ -28,7 +28,7 @@ jobs:
       - name: Build digests
         run: |
           for trade in elektro haustechnik schreiner dach maler reinigung; do
-            python3 digest/digest.py --trade "$trade" --region franken
+            python3 digest/digest.py --trade "$trade" --region franken --pdf
           done
           # keep the download cache small: drop exports older than 70 days
           find .digest-cache -name '*.zip' -mtime +70 -delete || true
