@@ -1,56 +1,8 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-28",
  "trade": "reinigung",
  "region": "franken",
  "tenders": [
-  {
-   "notice": "fe41987b-819b-43d4-a706-a40f27f3fc49",
-   "version": "01",
-   "issued": "2026-11-25",
-   "buyer": "Freistaat Bayern vertreten durch das Bayerische Landesamt für Steuern - Zentrale Vergabestelle -",
-   "project": "Unterhaltsreinigung für das ADBV Schwabach + Glas- und Rahmenreinigung für das ADBV und FA Schwabach",
-   "title": "Glas- und Rahmenreinigung für das ADBV und FA Schwabach",
-   "description": "Glas- und Rahmenreinigung für das Amt für Digitalisierung, Breitband und Vermessung Schwabach (Theodor-Heuss-Straße 61) und das Finanzamt Mittelfranken-Ost, Standort Schwabach (Theodor-Heuss-Straße 63)",
-   "main_cpv": "90911300",
-   "cpv": [
-    "90911300"
-   ],
-   "nuts": [
-    "DE255"
-   ],
-   "city": "Schwabach",
-   "deadline": "2027-01-11",
-   "start": "2027-05-01",
-   "end": "2033-04-30",
-   "duration": "",
-   "value": null,
-   "docs": "https://www.evergabe.bayern.de/evergabe.bieter/api/supplier/external/deeplink/subproject/231cead1-6abf-4d80-80c0-aeef37a361c0",
-   "sme": false
-  },
-  {
-   "notice": "fe41987b-819b-43d4-a706-a40f27f3fc49",
-   "version": "01",
-   "issued": "2026-11-25",
-   "buyer": "Freistaat Bayern vertreten durch das Bayerische Landesamt für Steuern - Zentrale Vergabestelle -",
-   "project": "Unterhaltsreinigung für das ADBV Schwabach + Glas- und Rahmenreinigung für das ADBV und FA Schwabach",
-   "title": "Unterhaltsreinigung für das ADBV Schwabach",
-   "description": "Unterhaltsreinigung für das Amt für Digitalisierung, Breitband und Vermessung Schwabach (Theodor-Heuss-Straße 61)",
-   "main_cpv": "90911200",
-   "cpv": [
-    "90911200"
-   ],
-   "nuts": [
-    "DE255"
-   ],
-   "city": "Schwabach",
-   "deadline": "2027-01-11",
-   "start": "2027-05-01",
-   "end": "2033-04-30",
-   "duration": "",
-   "value": null,
-   "docs": "https://www.evergabe.bayern.de/evergabe.bieter/api/supplier/external/deeplink/subproject/231cead1-6abf-4d80-80c0-aeef37a361c0",
-   "sme": false
-  },
   {
    "notice": "95828d3a-34f6-4cb5-aad7-926a3f415400",
    "version": "01",
@@ -74,6 +26,54 @@
    "duration": "",
    "value": null,
    "docs": "https://bieterzugang.deutsche-evergabe.de/evergabe.bieter/api/supplier/external/deeplink/subproject/e81c806d-3b30-42ea-9479-7f8300af0ae8",
+   "sme": false
+  },
+  {
+   "notice": "59fbb082-f1b4-4e21-93e6-2600d7d4acc1",
+   "version": "01",
+   "issued": "2026-12-22",
+   "buyer": "Freistaat Bayern vertreten durch das Bayerische Landesamt für Steuern - Zentrale Vergabestelle -",
+   "project": "Unterhaltsreinigung für das ADBV Schwabach + Glas- und Rahmenreinigung für das ADBV und FA Schwabach",
+   "title": "Glas- und Rahmenreinigung für das ADBV und FA Schwabach",
+   "description": "Glas- und Rahmenreinigung für das Amt für Digitalisierung, Breitband und Vermessung Schwabach (Theodor-Heuss-Straße 61) und das Finanzamt Mittelfranken-Ost, Standort Schwabach (Theodor-Heuss-Straße 63)",
+   "main_cpv": "90911300",
+   "cpv": [
+    "90911300"
+   ],
+   "nuts": [
+    "DE255"
+   ],
+   "city": "Schwabach",
+   "deadline": "2027-01-27",
+   "start": "2028-05-01",
+   "end": "2034-04-30",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.evergabe.bayern.de/evergabe.bieter/api/supplier/external/deeplink/subproject/9a01f2b3-96fe-4a12-ba0b-93c37cc14e24",
+   "sme": false
+  },
+  {
+   "notice": "59fbb082-f1b4-4e21-93e6-2600d7d4acc1",
+   "version": "01",
+   "issued": "2026-12-22",
+   "buyer": "Freistaat Bayern vertreten durch das Bayerische Landesamt für Steuern - Zentrale Vergabestelle -",
+   "project": "Unterhaltsreinigung für das ADBV Schwabach + Glas- und Rahmenreinigung für das ADBV und FA Schwabach",
+   "title": "Unterhaltsreinigung für das ADBV Schwabach",
+   "description": "Unterhaltsreinigung für das Amt für Digitalisierung, Breitband und Vermessung Schwabach (Theodor-Heuss-Straße 61)",
+   "main_cpv": "90911200",
+   "cpv": [
+    "90911200"
+   ],
+   "nuts": [
+    "DE255"
+   ],
+   "city": "Schwabach",
+   "deadline": "2027-01-27",
+   "start": "2028-05-01",
+   "end": "2034-04-30",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.evergabe.bayern.de/evergabe.bieter/api/supplier/external/deeplink/subproject/9a01f2b3-96fe-4a12-ba0b-93c37cc14e24",
    "sme": false
   }
  ]

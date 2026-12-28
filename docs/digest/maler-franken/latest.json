@@ -1,0 +1,58 @@
+{
+ "date": "2026-12-28",
+ "trade": "maler",
+ "region": "franken",
+ "tenders": [
+  {
+   "notice": "8ea6626b-97ec-4794-a143-bd2d48b73734",
+   "version": "01",
+   "issued": "2026-12-01",
+   "buyer": "Gemeinde Litzendorf",
+   "project": "ZV - Litzendorf - Revitalisierung des Areals ehem. Brauerei und Gaststätte Winkler in Melkendorf - Malerarbeiten Gästehaus",
+   "title": "ZV - Litzendorf - Revitalisierung des Areals ehem. Brauerei und Gaststätte Winkler in Melkendorf - Malerarbeiten Gästehaus: Im Gästehaus werden in allen Geschossen Malerarbeiten benötigt. Es …",
+   "description": "Im Gästehaus werden in allen Geschossen Malerarbeiten benötigt. Es werden sowohl Dispersionsansitriche als auch Latexanstirche in Sanitärräumen benötigt. Des weiteren sind  Beschichtungsarbeiten von Stahlelementen auszuführen.\n\n- Schutzabdeckungen usw.\n- Wandflächen Gesamt: ca. 1.750 m²\n- Deckenflächen Gesamt: ca. 560 m²\n- Brandschutzbeschichtung: ca. 1,5 m²\n- Überarbeitung Treppengeländer (neu lackieren): 1 Stück über 3 Geschosse",
+   "main_cpv": "45442100",
+   "cpv": [
+    "45442100"
+   ],
+   "nuts": [
+    "DE245"
+   ],
+   "city": "Litzendorf",
+   "deadline": "2027-01-12",
+   "start": "2027-05-03",
+   "end": "2027-05-28",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.tender24.de/NetServer/TenderingProcedureDetails?function=_Details&TenderOID=54321-Tender-1a22ba305e8-bc2c0143f7baacb",
+   "sme": true
+  },
+  {
+   "notice": "a6328abb-5b93-4e22-a4b5-2adb28f7b21a",
+   "version": "01",
+   "issued": "2026-12-17",
+   "buyer": "Stadt Roth",
+   "project": "VE-312 Maler- und Lackierarbeiten",
+   "title": "VE-312 Maler- und Lackierarbeiten: -Hauptmassen:82 + 3 Stück     Zargen von Innentüren und -fenstern …",
+   "description": "-Hauptmassen:82 + 3 Stück     Zargen von Innentüren und -fenstern lackieren + 3 Aufzugsportale         3.300 m²           Beschichtung Wandflächen260 m²             Beschichtung Deckenflächen           2.950 m²           Malervlies",
+   "main_cpv": "45440000",
+   "cpv": [
+    "45440000",
+    "45442000",
+    "45442100",
+    "45442110"
+   ],
+   "nuts": [
+    "DE25B"
+   ],
+   "city": "Roth",
+   "deadline": "2027-01-21",
+   "start": "2027-06-21",
+   "end": "2027-08-13",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332666",
+   "sme": false
+  }
+ ]
+}

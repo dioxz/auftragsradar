@@ -1,0 +1,140 @@
+{
+ "date": "2026-12-28",
+ "trade": "dach",
+ "region": "franken",
+ "tenders": [
+  {
+   "notice": "c7050a5f-8e46-4b82-a453-9200aa5c45c3",
+   "version": "01",
+   "issued": "2026-12-04",
+   "buyer": "Stadt Nürnberg - Stadtentwässerung und Umweltanalytik Nürnberg",
+   "project": "rekoSUN - Bauphase 2 - F10 - Dachdeckerarbeiten",
+   "title": "rekoSUN - Bauphase 2 - F10 - Dachdeckerarbeiten: Die Stadtentwässerung und Umweltanalytik Nürnberg (SUN) plant im …",
+   "description": "Die Stadtentwässerung und Umweltanalytik Nürnberg (SUN) plant im Rahmen der baulichen Neuordnung des Betriebsgeländes (Projekt rekoSUN) im ersten Bauabschnitt der zweiten Bauphase die Errichtung einer offenen Bereitstellungshalle für Anhänger (Gebäude F10).\n\nDachdecker und Entwässerungsleistungen, extensives Gründach mit UK für Photovoltaik mit Haupt- \nund Notentwässerung\n350 m2  Dachfläche Trapezbech\n110 lfdm Attikaauflage \n40 m Regenleitungen verzinkt\n78 Montagemodule UK Solarpaneele\n1 Psch Fertig- und Entwicklungspflege",
+   "main_cpv": "45261213",
+   "cpv": [
+    "45261213",
+    "44163110",
+    "45261410"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-12",
+   "start": "2027-04-12",
+   "end": "2027-08-20",
+   "duration": "",
+   "value": null,
+   "docs": "https://bieterzugang.deutsche-evergabe.de/evergabe.bieter/api/supplier/external/deeplink/subproject/3a3cd81d-1f36-4abf-9f06-38070c5c2ef0",
+   "sme": false
+  },
+  {
+   "notice": "1b666d5a-0053-431f-9e1b-dd80378fce00",
+   "version": "01",
+   "issued": "2026-12-04",
+   "buyer": "Markt  Sugenheim",
+   "project": "Generalsanierung und Erweiterung der Grundschule Sugenheim mit Turnhalle und Hort, BA3 - hier: LV 306 Dachdecker-und Spenglerarbeiten",
+   "title": "LV 306 Dachdecker-und Spenglerarbeiten",
+   "description": "Der Markt Sugenheim plant die Generalsanierung und Erweiterung der Ehegrundschule, sowie der zugehörigen Sporthalle und Hort in Sugenheim.Dafür werden hier die Leistungen für den 3. BA  - die Sporthalle - für LV LV 306 Dachdecker-und Spenglerarbeiten ausgeschrieben.Grobmassen:Dachabdichtungs- und Reparaturarbeiten- Anpassungen der Dachabdichtung- ca. ca. 123 lfm Attikaabdeckung",
+   "main_cpv": "45214210",
+   "cpv": [
+    "45214210",
+    "45212225",
+    "45260000",
+    "45261300",
+    "45261320",
+    "45262670"
+   ],
+   "nuts": [
+    "DE25A"
+   ],
+   "city": "Sugenheim",
+   "deadline": "2027-01-19",
+   "start": "2027-03-15",
+   "end": "2027-04-28",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332574",
+   "sme": true
+  },
+  {
+   "notice": "6769569d-f0e4-4436-9b29-f2f4786ac0d2",
+   "version": "01",
+   "issued": "2026-12-21",
+   "buyer": "Stadt  Gefrees",
+   "project": "Stadt Gefrees-Sanierung Stadthalle-Abdichtungsarbeiten",
+   "title": "Stadt Gefrees-Sanierung Stadthalle-Abdichtungsarbeiten: - 3-komponentigen Feuchtigkeitssperre, ca. 80 m2",
+   "description": "- 3-komponentigen Feuchtigkeitssperre, ca. 80 m2\n- 2-komponentiges Epoxidharzbindemittel als Abdichtung, ca. 80 m2\n- Beschichtung Betonboden/Zementestrich, ca. 29 m2",
+   "main_cpv": "45261420",
+   "cpv": [
+    "45261420"
+   ],
+   "nuts": [
+    "DE246"
+   ],
+   "city": "",
+   "deadline": "2027-01-26",
+   "start": "2027-02-22",
+   "end": "2027-03-12",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.deutsche-evergabe.de/dashboards/dashboard_off/6769569d-f0e4-4436-9b29-f2f4786ac0d2",
+   "sme": false
+  },
+  {
+   "notice": "1f49247c-8b81-464a-8a5e-86aefdf3b753",
+   "version": "01",
+   "issued": "2026-12-21",
+   "buyer": "Handwerkskammer für Oberfranken",
+   "project": "BZ BA-306 / Zimmererarbeiten",
+   "title": "BZ BA-306 / Zimmererarbeiten: Die Handwerkskammer für Oberfranken mit Sitz in Bayreuth plant die …",
+   "description": "Die Handwerkskammer für Oberfranken mit Sitz in Bayreuth plant die Errichtung eines Bildungszentrums am Standort Bamberg.\n\nDie nach dieser Ausschreibung zu erbringenden Leistungen beschreiben\n- Holzbau- und Zimmererarbeiten\n* Allgemeine Leistungen\n* Holzbauarbeiten Hallendächer\n* Verbindungsmittel\n* Sonstige Leistungen\nLeistungen gemäß VOB Teil B und C, insbesondere DIN 18299 „Allgemeine Regelungen für Bauarbeiten jeder Art“. Einhaltung\naller einschlägigen Vorschriften: ArbStättV, DGUV, TRBS, StVO, StVZO, LBO Bayern, BayBO, WHG, AwSV, KrWG,\nBaustellenverordnung (BaustellV).",
+   "main_cpv": "45261100",
+   "cpv": [
+    "45261100",
+    "45422100"
+   ],
+   "nuts": [
+    "DE241"
+   ],
+   "city": "Bamberg",
+   "deadline": "2027-02-02",
+   "start": "2027-05-10",
+   "end": "2027-12-03",
+   "duration": "",
+   "value": 502322.6,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=333126",
+   "sme": true
+  },
+  {
+   "notice": "e3df5d23-657a-45cd-be42-e18292585572",
+   "version": "01",
+   "issued": "2026-12-17",
+   "buyer": "Stadt Nürnberg, U-Bahnbauamt",
+   "project": "VP5120 Betoninstandsetzung Block 5",
+   "title": "VP5120 Betoninstandsetzung Block 5: Gegenstand dieser Baubeschreibung ist der Rückbau der bestehenden …",
+   "description": "Gegenstand dieser Baubeschreibung ist der Rückbau der bestehenden Abdichtung und Abdichtungsschutzschicht, die Betoninstandsetzung der Oberseite der U-Bahn-Decke sowie die Herstellung einer neuen Abdichtung einschließlich Fugenabdichtung und Schutzschicht im 1. Bauabschnitt des U-Bahnhofs Plärrer.\nDer Leistungsbereich umfasst den Bereich Block 5 einschließlich der Blockfuge Block 4/5 und eines Streifens von ca. 2 m des Blocks 4 (U1, BW 217) und das Bauwerk 217.2 (Block 6 und 7, Fußgängertunnel).\nAuszuführen ist eine Probesanierung in 3 Bereichen vor Beginn des flächigen Rückbaus der asbesthaltigen Abdichtung. Bodenaushub und Rückbau der Abdichtungsschutzschicht und der bestehenden Abdichtung. \nHochdruckwasserstrahlen (HDW) und Prüfung der Betonoberfläche. Betoninstandsetzung durch Abtragen des schadhaften Betons, Reprofilierung, Rissverpressung und Versiegelung der Oberflächen, ggfs. Kratzspachtelung.\nAufbringen einer neuen Abdichtung inkl., Fugenausbildung und Schutzschicht.",
+   "main_cpv": "45261420",
+   "cpv": [
+    "45261420",
+    "45223500",
+    "45262300",
+    "45262310",
+    "45262330",
+    "45262660"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-02-09",
+   "start": "2027-05-18",
+   "end": "2027-10-13",
+   "duration": "",
+   "value": null,
+   "docs": "https://bieterzugang.deutsche-evergabe.de/evergabe.bieter/api/supplier/external/deeplink/subproject/5072d939-3db1-4eec-b2fa-250900340a0b",
+   "sme": false
+  }
+ ]
+}

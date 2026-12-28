@@ -1,61 +1,8 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-28",
  "trade": "elektro",
  "region": "franken",
  "tenders": [
-  {
-   "notice": "bc1efd2e-9262-49ff-ae56-85c8cfd58b68",
-   "version": "01",
-   "issued": "2026-11-18",
-   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
-   "project": "Energiezentrale NEA und Schaltanlagen",
-   "title": "Energiezentrale NEA und Schaltanlagen: - 20 kV-Schaltanlage, gasisoliert, 4 Schaltfelder",
-   "description": "- 20 kV-Schaltanlage, gasisoliert, 4 Schaltfelder\n- Zwei Trockentransformatoren 800 kVA\n- Niederspannungsschaltanlagen, 9 Schaltfelder\n- Ersatznetzanlage 500 kVA",
-   "main_cpv": "45311000",
-   "cpv": [
-    "45311000"
-   ],
-   "nuts": [
-    "DE252"
-   ],
-   "city": "Erlangen",
-   "deadline": "2026-12-22",
-   "start": "2027-06-21",
-   "end": "2028-12-22",
-   "duration": "",
-   "value": 1171004.77,
-   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/304517",
-   "sme": false
-  },
-  {
-   "notice": "d304076e-922d-4e60-961f-56e9dc2925ce",
-   "version": "01",
-   "issued": "2026-11-25",
-   "buyer": "Klinikum Nürnberg",
-   "project": "Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Potentialausgleich",
-   "title": "Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Potentialausgleich: 1750 m Erdungskabel und -leitungen;",
-   "description": "1750 m Erdungskabel und -leitungen;\n130 Erdungsschellen",
-   "main_cpv": "45215100",
-   "cpv": [
-    "45215100",
-    "45215130",
-    "45311200",
-    "45312100",
-    "45312310",
-    "45314000"
-   ],
-   "nuts": [
-    "DE254"
-   ],
-   "city": "",
-   "deadline": "2027-01-11",
-   "start": "2027-02-15",
-   "end": "2027-03-31",
-   "duration": "",
-   "value": null,
-   "docs": "https://www.deutsche-evergabe.de/dashboards/dashboard_off/d304076e-922d-4e60-961f-56e9dc2925ce",
-   "sme": false
-  },
   {
    "notice": "73754391-c246-49a7-a800-7ed39fc4c2ba",
    "version": "01",
@@ -457,6 +404,126 @@
    "value": null,
    "docs": "https://www.evergabe-online.de/tenderdocuments.html?id=911446",
    "sme": true
+  },
+  {
+   "notice": "097b33ae-2e96-405c-869d-72e64c79b683",
+   "version": "01",
+   "issued": "2026-12-21",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Energiezentralen RG",
+   "title": "Energiezentralen Los 1",
+   "description": "Ausschreibung mit 2 Losen:\nLos 1: Energiezentralen Bauleistung\nLos 2: Energiezentralen Interimsbetrieb\nAufbau der Elektro Energiezentralen bestehend aus:\n- Mittelspannungsschaltanlagen zur Übergabe und Zählung\n- Mittelspannungsschaltanlage zur Versorgung der Transformatoren\n- Schutzgeräte Mittelspannung\n- Transformatoren für die Versorgung\n- Schienenverteiler zur Anbindung der Transformatoren an die Hauptverteilungen\n- Hauptverteilungen zur Andienung der Flächen\n- Schienenverteiler zur Verteilung in die Fläche\n- Fernwirksystem für Schalthandlungen\n- Notstromgenerator mit Peripherie und Tankanlage\n- Hauptverteilung des Generators\n- Schienenverteiler mob. Generator\n\n-Interimsbetrieb\n\nBitte beachten Sie, dass der Beginn der Montage auf der Baustelle vom Ausführungsbeginn abweicht. Details finden Sie im Formblatt 214.H Punkt 1.2.",
+   "main_cpv": "45315500",
+   "cpv": [
+    "45315500"
+   ],
+   "nuts": [
+    "DE252"
+   ],
+   "city": "Erlangen",
+   "deadline": "2027-02-02",
+   "start": "2027-04-27",
+   "end": "2029-12-31",
+   "duration": "",
+   "value": 10241202.37,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/306080",
+   "sme": false
+  },
+  {
+   "notice": "3d5db5f1-94ea-4f91-ace4-85a3d9564c41",
+   "version": "01",
+   "issued": "2026-12-23",
+   "buyer": "Schwimmverein Bamberg e.V.",
+   "project": "SVB Elektroarbeiten PV-Anlage + Energiespeicher",
+   "title": "SVB Elektroarbeiten PV-Anlage + Energiespeicher: NKI: Modellprojekt zur Errichtung einer CO2-neutralen …",
+   "description": "NKI: Modellprojekt zur Errichtung einer CO2-neutralen Energieversorgung im Freibad des SV Bamberg e. V.",
+   "main_cpv": "45311000",
+   "cpv": [
+    "45311000"
+   ],
+   "nuts": [
+    "DE241"
+   ],
+   "city": "",
+   "deadline": "2027-02-03",
+   "start": "2027-04-05",
+   "end": "2027-05-19",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=333222",
+   "sme": true
+  },
+  {
+   "notice": "aa64cd84-8ecb-4552-aba6-73b75e53e3a4",
+   "version": "01",
+   "issued": "2026-12-21",
+   "buyer": "Regens-Wagner-Stiftung Zell, als Rechtsträger von Regens Wagner Absberg vertreten durch die Direktion der Regens-Wagner-Stiftungen",
+   "project": "AB 31 Neubau Wohnheim Deutschordenstr.",
+   "title": "Elektroinstallation",
+   "description": "Elektroinstallation",
+   "main_cpv": "45311200",
+   "cpv": [
+    "45311200"
+   ],
+   "nuts": [
+    "DE25C"
+   ],
+   "city": "Absberg",
+   "deadline": "2027-02-04",
+   "start": "2027-09-20",
+   "end": "2029-10-26",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=333150",
+   "sme": true
+  },
+  {
+   "notice": "efbf9a0f-6893-47ac-b1b8-586c84139da0",
+   "version": "01",
+   "issued": "2026-12-23",
+   "buyer": "Gemeinnützige Gesellschaft für soziale Dienste -DAA- mbH",
+   "project": "GGSD - Schulneubau in Coburg: Elektroinstallationsarbeiten, Estricharbeiten, Trockenbauarbeiten",
+   "title": "Elektroinstallationsarbeiten",
+   "description": "Gegenstand der Beschaffung sind Elektro-, Estrich- und Trockenbauarbeiten in drei Losen für den Neubau eines privaten beruflichen Schulzentrums der GGSD in Coburg, eines nicht unterkellerten, teils ein- und teils viergeschossigen Gebäudes in Stahlbeton-Massivbauweise. Los 1 umfasst die komplette Stark- und Schwachstrominstallation einschließlich Photovoltaikanlage mit Batteriespeicher, Blitzschutz, Verteilungen, Innen-, Außen- und Sicherheitsbeleuchtung, Brandmelde- und Sprachalarmanlage, passivem Datennetz, Sprechanlage, Sonnenschutzsteuerung, Ladeinfrastruktur, Brandschutzmaßnahmen und Baustrom sowie Prüfung, Inbetriebnahme und Dokumentation. Los 2 umfasst die Untergrundreinigung, die Abdichtung der Bodenplatte, die erste Lage der Fußbodendämmung und den schwimmenden Zementestrich als Heizestrich auf bauseits verlegter Fußbodenheizung. Los 3 umfasst nichttragende Metallständerwände, teils mit Schall- und Brandschutzanforderungen, Vorsatzschalen sowie abgehängte Raster-, Akustik- und Gipsplattendecken einschließlich Öffnungen, Anschlüssen, Revisionsklappen und Verspachtelung. Art und Umfang der Leistungen ergeben sich im Einzelnen aus den Leistungsverzeichnissen der jeweiligen Lose.",
+   "main_cpv": "45311200",
+   "cpv": [
+    "45311200"
+   ],
+   "nuts": [
+    "DE243"
+   ],
+   "city": "Coburg",
+   "deadline": "2027-02-05",
+   "start": "",
+   "end": "",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.dtvp.de/Satellite/notice/CXP4YLV46GU/documents",
+   "sme": false
+  },
+  {
+   "notice": "acf1d884-85c2-41d1-93eb-858426d88db7",
+   "version": "01",
+   "issued": "2026-12-22",
+   "buyer": "Landkreis Kulmbach",
+   "project": "Sanierung A-Bau Berufliches Schulzentrum Kulmbach",
+   "title": "Nieder- und Mittelspannungsanlagen",
+   "description": "1 Niederspannungsschaltanlage9 Klein-Unterverteilungen und Verteilerca. 26.400 m Kabel und Leitungenca. 140 m Kabelrinnen und 100 m Brüstungskanäleca. 380 Schutzkontaktsteckdosenca. 650 Leuchten der Allgemeinbeleuchtungca. 80 Sicherheits- und Rettungszeichenleuchtenca. 13.750 m Datenkabel und 620 m LWL-Kabelca. 170 Daten-Auslassdosenca. 50 KNX-JalousieaktorenDemontage von ca. 3.570 m Kabeln und 470 Leuchten",
+   "main_cpv": "45310000",
+   "cpv": [
+    "45310000"
+   ],
+   "nuts": [
+    "DE24B"
+   ],
+   "city": "",
+   "deadline": "2027-02-09",
+   "start": "2027-04-01",
+   "end": "2028-09-30",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=333021",
+   "sme": false
   },
   {
    "notice": "f94383aa-0a42-479c-b82e-ee0ba28aab66",

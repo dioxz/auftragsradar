@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-28",
  "trade": "schreiner",
  "region": "franken",
  "tenders": [
@@ -103,6 +103,31 @@
    "sme": false
   },
   {
+   "notice": "35713f97-67ae-4dc2-8cd4-598eb2e755ba",
+   "version": "01",
+   "issued": "2026-12-16",
+   "buyer": "Stadt Nürnberg Hochbauamt",
+   "project": "Adam-Kraft-Straße 2_Tischlerarbeiten-Festeinbauten",
+   "title": "Adam-Kraft-Straße 2_Tischlerarbeiten-Festeinbauten: - Tafel-Installationswände mit Mediensäulen",
+   "description": "- Tafel-Installationswände mit Mediensäulen\n- Einbauküchen\n- Garderoben",
+   "main_cpv": "45421000",
+   "cpv": [
+    "45421000",
+    "45420000"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-01-21",
+   "start": "2027-04-16",
+   "end": "2029-02-19",
+   "duration": "",
+   "value": null,
+   "docs": "https://bieterzugang.deutsche-evergabe.de/evergabe.bieter/api/supplier/external/deeplink/subproject/d3a08cf2-3d60-42d9-85a7-6adfc3de02da",
+   "sme": false
+  },
+  {
    "notice": "3c7a25a3-4082-452d-aa99-e47c8e90d350",
    "version": "01",
    "issued": "2026-11-25",
@@ -155,6 +180,34 @@
    "value": null,
    "docs": "https://www.staatsanzeiger-eservices.de/aJs/EFormsBekVuUrl?z_param=332889",
    "sme": true
+  },
+  {
+   "notice": "e78ed7ee-fc31-4446-ba25-0c8d0babd87e",
+   "version": "01",
+   "issued": "2026-12-22",
+   "buyer": "Klinikum Nürnberg",
+   "project": "Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Türantriebe",
+   "title": "Neubau Kinderklinikum (EKiZ) und Wirtschaftshof - Klinikum Nürnberg Süd - Türantriebe: 7 St. Mechanische Restfertigstellung vorh. Türanlagen;",
+   "description": "7 St. Mechanische Restfertigstellung vorh. Türanlagen;\n6 St. Restfertigstellung mit automatischen Drehtürantrieben;\n6 St. Restfertigstellung vorhandener Feststellanlagen",
+   "main_cpv": "45215100",
+   "cpv": [
+    "45215100",
+    "45215130",
+    "45421110",
+    "45421130",
+    "45421131"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "",
+   "deadline": "2027-01-27",
+   "start": "2027-04-12",
+   "end": "2027-06-05",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.deutsche-evergabe.de/dashboards/dashboard_off/e78ed7ee-fc31-4446-ba25-0c8d0babd87e",
+   "sme": false
   },
   {
    "notice": "aa237f48-b470-4e14-ac95-736917255065",
@@ -228,6 +281,151 @@
    "duration": "",
    "value": null,
    "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/307357",
+   "sme": false
+  },
+  {
+   "notice": "bc7af691-b52b-481d-b386-2bfbfae1e2c2",
+   "version": "01",
+   "issued": "2026-12-17",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Stahlblechtueren",
+   "title": "Stahlblechtueren: 108 Stahlblechtüren, davon ca. 90 Türen mit Brandschutzanforderung, …",
+   "description": "108 Stahlblechtüren, davon ca. 90 Türen mit Brandschutzanforderung, ca. 53 St. mit Einbruchsschutzanforderungen RC3, 2 St.mit Anforderung RC2.",
+   "main_cpv": "45421131",
+   "cpv": [
+    "45421131",
+    "45262670"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-02-02",
+   "start": "2027-04-19",
+   "end": "2030-02-22",
+   "duration": "",
+   "value": 674747.9,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/301584",
+   "sme": false
+  },
+  {
+   "notice": "593fa2c3-e0ed-4d62-b35d-6059ca24f3ff",
+   "version": "01",
+   "issued": "2026-12-18",
+   "buyer": "Stadt Nürnberg Hochbauamt",
+   "project": "Zeppelinstraße 5, Lernort Zeppelinfeld - ehemaliger Bahnhof Dutzendteich, 2_0_601 Ausstellungsbau_Grafikproduktion",
+   "title": "Zeppelinstraße 5, Lernort Zeppelinfeld - ehemaliger Bahnhof Dutzendteich, 2_0_601 Ausstellungsbau_Grafikproduktion: Die Stadt Nürnberg hat mit den Bauten auf dem ehemaligen …",
+   "description": "Die Stadt Nürnberg hat mit den Bauten auf dem ehemaligen Reichsparteitagsgelände ein verantwortungsvolles Erbe von nationaler Bedeutung übernommen.\nDer Bahnhof Dutzendteich ist der zentrale Anlaufpunkt für das Besuchspublikum des Lernortes Zeppelinfeld.\nDas Planungsfeld umfasst das ehemalige Bahnhofsgebäude mit offener Bahnsteighalle ( Westflügel ), zweigeschossigem Mittelbau und eingeschossigem Ostflügel. Ferner umfasst es die dazugehörigen Außenanlagen.\nDas Grundstück verläuft auf nordöstlicher Seite entlang der Gleise der Deutschen Bahn; im Südwesten wird es durch die Zeppelinstraße begrenzt  (Länge gesamt ca. 220 m, Breite zw. ca. 18,0 m und 38,0 m). Die zwischen Beuthener und Zeppelinstraße gelegene Grün - und Verkehrsfläche kann in die Planungen für die Wegeführung mit einbezogen werden, fällt aber sonst nicht in den zu beplanenden Bereich.\nDas Gebäude selbst misst eine Gesamtlänge von ca. 72,0 m; die Flügelbauten sind ca. 11,0 bzw. 13,0 m breit, der Mittelbau ca. 17,0 m.\nDie Bahnsteighalle und der eingeschossige Ostflügel sind nicht unterkellert. Der Mittelbau ist zweigeschossig und unterkellert.\nHier u.a.: \nGeländemodell, Pult, Stellwände, Sockel für Exponat Schiene, Folierungen, Schutzbeklebung Anlaufschutz auf Glastüren, Vogelschutzfolie, Tafel, Herstellund Vliestapete, Gebäudebeschriftung, Schilder, etc",
+   "main_cpv": "45212310",
+   "cpv": [
+    "45212310",
+    "30194200",
+    "30194220",
+    "32354800",
+    "34928470",
+    "34928471",
+    "34999400",
+    "39100000",
+    "39130000",
+    "39150000",
+    "39151000",
+    "39153000",
+    "39156000",
+    "39157000",
+    "42962100",
+    "44112310",
+    "44423400",
+    "45212000",
+    "45212300",
+    "45421141",
+    "45421152",
+    "79823000",
+    "79934000",
+    "92521100"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-02-02",
+   "start": "2027-03-20",
+   "end": "2027-08-20",
+   "duration": "",
+   "value": null,
+   "docs": "https://bieterzugang.deutsche-evergabe.de/evergabe.bieter/api/supplier/external/deeplink/subproject/f3c590a8-0c49-4a1b-b994-5d550df42a3e",
+   "sme": false
+  },
+  {
+   "notice": "2c17cb34-ed2c-4cd7-8ffe-bd219ca2ad2c",
+   "version": "01",
+   "issued": "2026-12-21",
+   "buyer": "Stadt Bamberg / Zentrale Beschaffungs- und Vergabestelle",
+   "project": "Sanierung mit Erweiterung Jugendzentrum Stadt Bamberg",
+   "title": "Sanierung mit Erweiterung Jugendzentrum Stadt Bamberg: Die Stadt Bamberg beabsichtigt das Jugendzentrum zu sanieren und um …",
+   "description": "Die Stadt Bamberg beabsichtigt das Jugendzentrum zu sanieren und um einen Neubau zu ergänzen.\nDas ehemalige Fabrikgebäude aus dem Jahre 1911 ist unterkellert und hat 3 Geschosse und ein nichtausgebautes Dachgeschoss. Die ebenfalls vorhandene Skaterhalle ist eingeschossig und wurde 1966 ergänzt. Der Neubau soll an die östliche Giebelwand des Hauptgebäudes angebaut werden.\n\nBeim ausgeschriebenen Gewerk handelt es sich um Fenster, Türen und Raffstoren-Markisen.\n\nArt und Umfang der zu erbringenden Leistungen sind der Leistungsbeschreibung und den übrigen Vergabeunterlagen zu entnehmen.",
+   "main_cpv": "45421100",
+   "cpv": [
+    "45421100"
+   ],
+   "nuts": [
+    "DE241"
+   ],
+   "city": "",
+   "deadline": "2027-02-04",
+   "start": "2027-02-22",
+   "end": "2027-05-14",
+   "duration": "",
+   "value": null,
+   "docs": "https://www.deutsche-evergabe.de/dashboards/dashboard_off/2c17cb34-ed2c-4cd7-8ffe-bd219ca2ad2c",
+   "sme": false
+  },
+  {
+   "notice": "0c490287-6359-4aca-8e6e-3a8eae7b42d8",
+   "version": "01",
+   "issued": "2026-12-18",
+   "buyer": "Stadt Nürnberg Hochbauamt",
+   "project": "Adam-Kraft-Straße 2 - Sanitäre Trennwände",
+   "title": "Adam-Kraft-Straße 2 - Sanitäre Trennwände: Einbau von sanitären Trennwänden in zwei Bauabschnitten",
+   "description": "Einbau von sanitären Trennwänden in zwei Bauabschnitten",
+   "main_cpv": "45421141",
+   "cpv": [
+    "45421141",
+    "45421152"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-02-15",
+   "start": "2027-04-16",
+   "end": "2029-03-05",
+   "duration": "",
+   "value": null,
+   "docs": "https://bieterzugang.deutsche-evergabe.de/evergabe.bieter/api/supplier/external/deeplink/subproject/075c03d6-a808-4efd-9d6b-e72cdd2bf5a4",
+   "sme": false
+  },
+  {
+   "notice": "0ca4b976-9b38-4be6-84ae-ef139448b37f",
+   "version": "01",
+   "issued": "2026-12-18",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Metallbau Entrauchung",
+   "title": "Metallbau Entrauchung: - Abbruch, Entsorgung Leibungsputz und Fenster",
+   "description": "- Abbruch, Entsorgung Leibungsputz und Fenster\n- Neue Aluminiumfenster\n- 5 neue Dunkelklappen Dacheinbau mit Einbruchsschutzgitter RC3\n- 65 Neue Dunkelklappen Wandeinbau mit Einbruchsschutz RC3\n- Aluminium-Innenfensterbänke, Anschlussbleche\n- Ausführung in 4 Bauabschnitten",
+   "main_cpv": "45421100",
+   "cpv": [
+    "45421100"
+   ],
+   "nuts": [
+    "DE254"
+   ],
+   "city": "Nürnberg",
+   "deadline": "2027-02-16",
+   "start": "2027-09-06",
+   "end": "2030-06-19",
+   "duration": "",
+   "value": 1225529.41,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/298951",
    "sme": false
   }
  ]

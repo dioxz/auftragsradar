@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-28",
  "trade": "haustechnik",
  "region": "franken",
  "tenders": [
@@ -365,6 +365,30 @@
    "duration": "",
    "value": 1643905.88,
    "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/304357",
+   "sme": false
+  },
+  {
+   "notice": "b9987c1a-501c-478c-8402-cc3e2001f365",
+   "version": "01",
+   "issued": "2026-12-23",
+   "buyer": "Staatliches Bauamt Erlangen-Nürnberg, Technische Geschäftsleitung,  SG Bau",
+   "project": "Heizung Kaelte",
+   "title": "Heizung-Kälte",
+   "description": "Ausschreibung (2 LOSE, siehe Formbl. 211, Nr. 10) Hinweis: Montagebeginn weicht vom Ausführungsbeginn ab (Details Formbl. 214.H, Pkt. 1.2).\n\nLOS 1: Heizung/Kälte (Erstausbau inkl. Grundinstallation)\n Wärme: 3 Wärmepumpen (~185 kW), Heizwasserverteilung, Pumpengruppen, Wärmetauscher & Pufferspeicher.\n-Klimakaltw. (2.750 kW): 3 wassergekühlte Kältemaschinen (~925 kW/Stk.), 4 hybride Rückkühler; Ringversorgung (Umluftkühlgeräte, Rack-Kühltüren, Technikflächen).\n-Warmwasserkühlung (10 MW): Direkte HPC-Flüssigkeitskühlung, 6 hybride Rückkühler (ohne CDUs), ganzjährig Freikühlung mit Wärmerückgewinnung.\n-RLT: 51 Umluftkühlgeräte (IT, Technik, Tape-Library, Batterie).\n-Allg.: Verteilung (Pufferspeicher/Pumpenkaskaden), ca. 4.700 m geschweißtes Stahlrohr (bis DN 500), Begleitung Lasttest (el./therm. Last).",
+   "main_cpv": "45331000",
+   "cpv": [
+    "45331000"
+   ],
+   "nuts": [
+    "DE252"
+   ],
+   "city": "Erlangen",
+   "deadline": "2027-02-16",
+   "start": "2027-04-29",
+   "end": "2029-12-31",
+   "duration": "",
+   "value": 11176342.21,
+   "docs": "https://www.meinauftrag.rib.de/public/DetailsByPlatformIdAndTenderId/platformId/1/tenderId/305233",
    "sme": false
   },
   {
